@@ -47975,5 +47975,343 @@
   "tone": [
    "tone aligned: inliers 1417 px 277852 corr 0.997 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.029, 1.046]"
   ]
+ },
+ "heartqueen_bt_idle": {
+  "id": "heartqueen_bt_idle",
+  "srcRes": "872x1068",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.537,
+   0.416
+  ],
+  "maxDiff": 33.05,
+  "fig": {
+   "top": 0.0631,
+   "foot": 0.9909,
+   "ax": 0.5368
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 85,
+  "bodyPx": 198,
+  "bodyPxF": 197.62,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 99,
+   "ramPct": 65
+  },
+  "mob": {
+   "file": "heartqueen-bt-idle-mob.webp",
+   "w": 156,
+   "h": 213,
+   "kb": 351.3,
+   "ramMb": 3.17
+  },
+  "lite": {
+   "file": "heartqueen-bt-idle-lite.webp",
+   "w": 109,
+   "h": 149,
+   "kb": 195.2,
+   "ramMb": 1.55
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 962 px 308942 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 213] sat [1.044, 1.052]"
+  ]
+ },
+ "heartqueen_bt_atk": {
+  "id": "heartqueen_bt_atk",
+  "srcRes": "872x1068",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 10,
+  "rel": 0.417,
+  "wpt": [
+   -0.255,
+   -0.88
+  ],
+  "wf": [
+   0.22,
+   0.2
+  ],
+  "maxDiff": 46.15,
+  "fig": {
+   "top": 0.0926,
+   "foot": 0.9911,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip",
+   "solid_cut(0.7%)"
+  ],
+  "crop": "LRTB",
+  "ho": {
+   "top": [
+    [
+     11,
+     0.279,
+     0.38
+    ],
+    [
+     18,
+     0.202,
+     0.23
+    ],
+    [
+     19,
+     0.205,
+     0.13
+    ]
+   ],
+   "left": [
+    [
+     16,
+     0.311,
+     0.12
+    ],
+    [
+     17,
+     0.163,
+     0.16
+    ]
+   ],
+   "col": "#ff796e"
+  },
+  "q": 65,
+  "bodyPx": 198,
+  "bodyPxF": 197.67,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 100,
+   "ramPct": 95
+  },
+  "mob": {
+   "file": "heartqueen-bt-atk-mob.webp",
+   "w": 180,
+   "h": 220,
+   "kb": 222.4,
+   "ramMb": 3.78
+  },
+  "lite": {
+   "file": "heartqueen-bt-atk-lite.webp",
+   "w": 126,
+   "h": 154,
+   "kb": 117.7,
+   "ramMb": 1.85
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 972 px 308938 corr 0.997 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.041, 1.049]"
+  ],
+  "byEye": true
+ },
+ "heartqueen_bt_sup": {
+  "id": "heartqueen_bt_sup",
+  "srcRes": "872x1068",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 14,
+  "rel": 0.583,
+  "wpt": [
+   0.172,
+   -0.748
+  ],
+  "wf": [
+   0.7,
+   0.3
+  ],
+  "maxDiff": 34.42,
+  "fig": {
+   "top": 0.0669,
+   "foot": 0.9909,
+   "ax": 0.5114
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "L",
+  "ho": null,
+  "q": 64,
+  "bodyPx": 198,
+  "bodyPxF": 197.74,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 99,
+   "ramPct": 107
+  },
+  "mob": {
+   "file": "heartqueen-bt-sup-mob.webp",
+   "w": 180,
+   "h": 214,
+   "kb": 228.5,
+   "ramMb": 3.67
+  },
+  "lite": {
+   "file": "heartqueen-bt-sup-lite.webp",
+   "w": 126,
+   "h": 150,
+   "kb": 126.1,
+   "ramMb": 1.8
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 974 px 309024 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 213] sat [1.041, 1.048]"
+  ],
+  "byEye": true
+ },
+ "heartqueen_bt_hyp": {
+  "id": "heartqueen_bt_hyp",
+  "srcRes": "872x1068",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 14,
+  "rel": 0.583,
+  "wpt": [
+   -0.055,
+   -0.677
+  ],
+  "wf": [
+   0.44,
+   0.383
+  ],
+  "maxDiff": 60.79,
+  "fig": {
+   "top": 0.0926,
+   "foot": 0.9911,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "LRTB",
+  "ho": {
+   "top": [
+    [
+     10,
+     0.644,
+     0.19
+    ],
+    [
+     12,
+     0.349,
+     0.13
+    ],
+    [
+     13,
+     0.411,
+     0.24
+    ],
+    [
+     14,
+     0.609,
+     0.6
+    ],
+    [
+     20,
+     0.242,
+     0.2
+    ]
+   ],
+   "left": [
+    [
+     8,
+     0.596,
+     0.43
+    ],
+    [
+     14,
+     0.809,
+     0.86
+    ],
+    [
+     15,
+     0.749,
+     0.88
+    ],
+    [
+     16,
+     0.657,
+     0.59
+    ],
+    [
+     17,
+     0.552,
+     0.9
+    ],
+    [
+     18,
+     0.335,
+     0.88
+    ],
+    [
+     19,
+     0.194,
+     0.53
+    ]
+   ],
+   "right": [
+    [
+     9,
+     0.369,
+     0.89
+    ],
+    [
+     10,
+     0.329,
+     0.07
+    ]
+   ],
+   "col": "#fe6f71"
+  },
+  "q": 62,
+  "bodyPx": 198,
+  "bodyPxF": 197.67,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 99,
+   "ramPct": 88
+  },
+  "mob": {
+   "file": "heartqueen-bt-hyp-mob.webp",
+   "w": 180,
+   "h": 220,
+   "kb": 219.3,
+   "ramMb": 3.78
+  },
+  "lite": {
+   "file": "heartqueen-bt-hyp-lite.webp",
+   "w": 126,
+   "h": 154,
+   "kb": 119.9,
+   "ramMb": 1.85
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 938 px 309011 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 174, 213] sat [1.042, 1.052]"
+  ]
  }
 }
