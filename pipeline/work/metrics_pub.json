@@ -49636,53 +49636,64 @@
   "frames": 25,
   "cols": 5,
   "rows": 5,
-  "impact": 9,
-  "rel": 0.375,
+  "impact": 12,
+  "rel": 0.5,
   "wpt": [
-   0.032,
-   -0.426
+   0.125,
+   -0.518
   ],
   "wf": [
-   0.52,
-   0.58
+   0.67,
+   0.5
   ],
-  "maxDiff": 36.52,
+  "maxDiff": 57.51,
   "fig": {
-   "top": 0.0571,
-   "foot": 0.9673,
-   "ax": 0.4671
+   "top": 0.0576,
+   "foot": 0.9755,
+   "ax": 0.4699
   },
-  "defects": [],
+  "defects": [
+   "raw_edge_clip"
+  ],
   "crop": null,
-  "ho": null,
-  "q": 90,
+  "ho": {
+   "right": [
+    [
+     12,
+     0.484,
+     0.68
+    ]
+   ],
+   "col": "#ffb292"
+  },
+  "q": 91,
   "bodyPx": 198,
-  "bodyPxF": 198.42,
+  "bodyPxF": 198.27,
   "v": 21,
   "live": {
    "key": "sup",
    "kb": 231.0,
    "ramMb": 3.44,
-   "kbPct": 99,
-   "ramPct": 72
+   "kbPct": 96,
+   "ramPct": 74
   },
   "mob": {
    "file": "liquidator-bt-sup-mob.webp",
-   "w": 119,
-   "h": 218,
-   "kb": 227.8,
-   "ramMb": 2.47
+   "w": 124,
+   "h": 216,
+   "kb": 220.9,
+   "ramMb": 2.55
   },
   "lite": {
    "file": "liquidator-bt-sup-lite.webp",
-   "w": 83,
-   "h": 153,
-   "kb": 126.5,
-   "ramMb": 1.21
+   "w": 87,
+   "h": 151,
+   "kb": 125.2,
+   "ramMb": 1.25
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 786 px 259371 corr 0.999 curve 40/80/124/170/210 -> [40, 81, 126, 173, 213] sat [1.0, 1.0]"
+   "tone aligned: inliers 818 px 259375 corr 0.999 curve 40/80/124/170/210 -> [40, 81, 126, 173, 214] sat [1.001, 1.0]"
   ],
   "byEye": true
  },

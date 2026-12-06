@@ -141,10 +141,10 @@
   ]
  },
  "liquidator_bt_sup": {
-  "f": 9,
+  "f": 12,
   "wf": [
-   0.52,
-   0.58
+   0.67,
+   0.5
   ]
  },
  "liquidator_bt_hyp": {
