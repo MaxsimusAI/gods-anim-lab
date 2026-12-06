@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=153",
+ "stand": "http://localhost:8766/app.js?v=154",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -1721,45 +1721,45 @@
     },
     {
      "key": "new_bt",
-     "dur": 1.54,
-     "rel": 0.25,
-     "impact": 6,
-     "src": "seeker-bt-atk-mob.webp?k=147",
+     "dur": 1.25,
+     "rel": 0.333,
+     "impact": 8,
+     "src": "seeker-bt-atk-mob.webp?k=154",
      "ns": true,
      "prev": false,
      "sheetT": {
-      "dur": 1.54,
-      "rel": 0.25,
+      "dur": 1.25,
+      "rel": 0.333,
       "exp": 0.385,
-      "lag": 0,
+      "lag": 0.03125,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0,
+     "hold": 0.0313,
      "hits": [
-      712
+      737
      ],
      "heals": []
     },
     {
      "key": "new_ti",
-     "dur": 1.54,
-     "rel": 0.25,
-     "impact": 6,
-     "src": "seeker-bt-atk-mob.webp?k=147",
+     "dur": 1.25,
+     "rel": 0.333,
+     "impact": 8,
+     "src": "seeker-bt-atk-mob.webp?k=154",
      "ns": true,
      "prev": false,
      "sheetT": {
-      "dur": 1.54,
-      "rel": 0.25,
+      "dur": 1.25,
+      "rel": 0.333,
       "exp": 0.385,
-      "lag": 0,
+      "lag": 0.03125,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0,
+     "hold": 0.0313,
      "hits": [
-      712
+      737
      ],
      "heals": []
     }
@@ -1786,7 +1786,7 @@
      "dur": 1.802,
      "rel": 0.333,
      "impact": 8,
-     "src": "seeker-bt-sup-mob.webp?k=147",
+     "src": "seeker-bt-sup-mob.webp?k=154",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1809,7 +1809,7 @@
      "dur": 1.802,
      "rel": 0.333,
      "impact": 8,
-     "src": "seeker-bt-sup-mob.webp?k=147",
+     "src": "seeker-bt-sup-mob.webp?k=154",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1850,7 +1850,7 @@
      "dur": 1.6,
      "rel": 0.375,
      "impact": 9,
-     "src": "seeker-bt-hyp-mob.webp?k=147",
+     "src": "seeker-bt-hyp-mob.webp?k=154",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1872,7 +1872,7 @@
      "dur": 1.6,
      "rel": 0.375,
      "impact": 9,
-     "src": "seeker-bt-hyp-mob.webp?k=147",
+     "src": "seeker-bt-hyp-mob.webp?k=154",
      "ns": true,
      "prev": false,
      "sheetT": {
