@@ -49365,62 +49365,53 @@
   "frames": 25,
   "cols": 5,
   "rows": 5,
-  "impact": 12,
-  "rel": 0.5,
+  "impact": 13,
+  "rel": 0.542,
   "wpt": [
-   -0.062,
-   -0.958
+   -0.193,
+   -0.859
   ],
   "wf": [
-   0.33,
-   0.1
+   0.14,
+   0.19
   ],
-  "maxDiff": 37.3,
+  "maxDiff": 24.27,
   "fig": {
-   "top": 0.0611,
-   "foot": 0.9909,
-   "ax": 0.4655
+   "top": 0.0582,
+   "foot": 0.9901,
+   "ax": 0.5
   },
   "defects": [],
   "crop": null,
-  "ho": {
-   "top": [
-    [
-     11,
-     0.328,
-     0.06
-    ]
-   ],
-   "col": "#ffbb90"
-  },
+  "ho": null,
   "q": 91,
   "bodyPx": 198,
-  "bodyPxF": 198.05,
+  "bodyPxF": 197.56,
   "v": 21,
   "live": {
    "key": "sup",
    "kb": 231.0,
    "ramMb": 3.44,
-   "kbPct": 81,
-   "ramPct": 54
+   "kbPct": 94,
+   "ramPct": 62
   },
   "mob": {
    "file": "cyborg-bt-sup-mob.webp",
-   "w": 91,
-   "h": 213,
-   "kb": 188.2,
-   "ramMb": 1.85
+   "w": 106,
+   "h": 212,
+   "kb": 217.2,
+   "ramMb": 2.14
   },
   "lite": {
    "file": "cyborg-bt-sup-lite.webp",
-   "w": 64,
-   "h": 149,
-   "kb": 115.9,
-   "ramMb": 0.91
+   "w": 74,
+   "h": 148,
+   "kb": 125.1,
+   "ramMb": 1.04
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 462 px 267877 corr 0.998 curve 40/80/124/170/210 -> [39, 80, 126, 174, 213] sat [1.0, 1.0]"
+   "tone aligned: inliers 472 px 267872 corr 0.998 curve 40/80/124/170/210 -> [40, 80, 126, 174, 213] sat [1.0, 1.0]"
   ],
   "byEye": true
  },
