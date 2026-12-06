@@ -49471,65 +49471,101 @@
   "frames": 25,
   "cols": 5,
   "rows": 5,
-  "impact": 11,
-  "rel": 0.458,
+  "impact": 8,
+  "rel": 0.333,
   "wpt": [
-   -0.047,
-   -0.856
+   0.0,
+   -0.88
   ],
   "wf": [
-   0.4,
-   0.22
+   0.5,
+   0.17
   ],
-  "maxDiff": 53.08,
+  "maxDiff": 62.84,
   "fig": {
-   "top": 0.0907,
-   "foot": 0.9912,
-   "ax": 0.4891
+   "top": 0.0582,
+   "foot": 0.9909,
+   "ax": 0.5
   },
   "defects": [
-   "raw_edge_clip",
-   "solid_cut(0.6%)"
+   "raw_edge_clip"
   ],
-  "crop": "TB",
+  "crop": null,
   "ho": {
    "left": [
     [
+     9,
+     0.414,
+     0.86
+    ],
+    [
+     10,
+     0.206,
+     0.29
+    ],
+    [
      11,
-     0.212,
-     0.24
+     0.204,
+     0.27
+    ],
+    [
+     12,
+     0.245,
+     0.15
     ]
    ],
-   "col": "#ffb987"
+   "right": [
+    [
+     8,
+     0.406,
+     0.85
+    ],
+    [
+     13,
+     0.22,
+     0.31
+    ],
+    [
+     14,
+     0.2,
+     0.25
+    ],
+    [
+     15,
+     0.198,
+     0.22
+    ]
+   ],
+   "col": "#fe7975"
   },
-  "q": 91,
+  "q": 86,
   "bodyPx": 198,
-  "bodyPxF": 198.11,
+  "bodyPxF": 197.73,
   "v": 21,
   "live": {
    "key": "hyp",
    "kb": 220.4,
    "ramMb": 4.28,
-   "kbPct": 90,
-   "ramPct": 51
+   "kbPct": 99,
+   "ramPct": 50
   },
   "mob": {
    "file": "cyborg-bt-hyp-mob.webp",
-   "w": 104,
-   "h": 220,
-   "kb": 199.4,
-   "ramMb": 2.18
+   "w": 106,
+   "h": 212,
+   "kb": 217.3,
+   "ramMb": 2.14
   },
   "lite": {
    "file": "cyborg-bt-hyp-lite.webp",
-   "w": 73,
-   "h": 154,
-   "kb": 120.7,
-   "ramMb": 1.07
+   "w": 74,
+   "h": 148,
+   "kb": 119.8,
+   "ramMb": 1.04
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 472 px 267852 corr 0.998 curve 40/80/124/170/210 -> [39, 80, 126, 174, 213] sat [1.0, 1.0]"
+   "tone aligned: inliers 491 px 267893 corr 0.998 curve 40/80/124/170/210 -> [39, 80, 126, 174, 213] sat [1.0, 1.0]"
   ],
   "byEye": true
  },

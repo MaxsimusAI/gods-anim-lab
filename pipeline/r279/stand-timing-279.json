@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=147",
+ "stand": "http://localhost:8766/app.js?v=148",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -1912,7 +1912,7 @@
      "dur": 1.25,
      "rel": 0.375,
      "impact": 9,
-     "src": "cyborg-bt-atk-mob.webp?k=142",
+     "src": "cyborg-bt-atk-mob.webp?k=148",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1934,7 +1934,7 @@
      "dur": 1.25,
      "rel": 0.375,
      "impact": 9,
-     "src": "cyborg-bt-atk-mob.webp?k=142",
+     "src": "cyborg-bt-atk-mob.webp?k=148",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1974,7 +1974,7 @@
      "dur": 1.5,
      "rel": 0.5,
      "impact": 12,
-     "src": "cyborg-bt-sup-mob.webp?k=142",
+     "src": "cyborg-bt-sup-mob.webp?k=148",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1999,7 +1999,7 @@
      "dur": 1.5,
      "rel": 0.5,
      "impact": 12,
-     "src": "cyborg-bt-sup-mob.webp?k=142",
+     "src": "cyborg-bt-sup-mob.webp?k=148",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -2039,49 +2039,49 @@
     },
     {
      "key": "new_bt",
-     "dur": 1.5,
-     "rel": 0.458,
-     "impact": 11,
-     "src": "cyborg-bt-hyp-mob.webp?k=142",
+     "dur": 1.802,
+     "rel": 0.333,
+     "impact": 8,
+     "src": "cyborg-bt-hyp-mob.webp?k=148",
      "ns": true,
      "prev": false,
      "sheetT": {
-      "dur": 1.5,
-      "rel": 0.458,
+      "dur": 1.8018018018018016,
+      "rel": 0.333,
       "exp": 0.6,
-      "lag": 0.08700000000000008,
+      "lag": 0,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0.087,
+     "hold": 0,
      "hits": [
-      837,
-      962,
-      1087
+      762,
+      887,
+      1012
      ],
      "heals": []
     },
     {
      "key": "new_ti",
-     "dur": 1.5,
-     "rel": 0.458,
-     "impact": 11,
-     "src": "cyborg-bt-hyp-mob.webp?k=142",
+     "dur": 1.802,
+     "rel": 0.333,
+     "impact": 8,
+     "src": "cyborg-bt-hyp-mob.webp?k=148",
      "ns": true,
      "prev": false,
      "sheetT": {
-      "dur": 1.5,
-      "rel": 0.458,
+      "dur": 1.8018018018018016,
+      "rel": 0.333,
       "exp": 0.6,
-      "lag": 0.08700000000000008,
+      "lag": 0,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0.087,
+     "hold": 0,
      "hits": [
-      837,
-      962,
-      1087
+      762,
+      887,
+      1012
      ],
      "heals": []
     }

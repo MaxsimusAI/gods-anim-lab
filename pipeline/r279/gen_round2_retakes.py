@@ -11,6 +11,19 @@ R['liquidator_bt_hyp'] = s[:a] + ('Release: he steps forward and lobs the grenad
     'at once he pulls a second grenade from the bandolier and lobs it the same way, and then a third, three quick overhand throws one after another, '
     'his knees bending and his shoulders turning with each throw while his chest keeps facing the viewer. ') + s[b:]
 WHY['liquidator_bt_hyp'] = 'take 1: one grenade only, then he turns side-on (Maxim/main asked for 2-3 grenades)'
+# liquidator_bt_sup take 1: on the shot a big orange fireball flash covers his whole body for a frame (against the prompt)
+s = R2['liquidator_bt_sup']
+a = s.index('Release:'); b = s.index('Recovery,')
+R['liquidator_bt_sup'] = s[:a] + ('Release: the laser sight switches off and he fires one short heavy volley, the barrels spinning and the gun pushing his shoulders back three times; '
+    'only small thin puffs of gray smoke roll out of the barrels and thin out; there is no fire, no flash and no explosion at the muzzle, the gun and his body never light up. ') + s[b:].replace('Recovery, the rest of the clip: the laser sight switches off, the barrels slow down,', 'Recovery, the rest of the clip: the barrels slow down,')
+WHY['liquidator_bt_sup'] = 'take 1: a big orange fireball flash covers his whole body on the shot frame'
+# cyborg_bt_sup take 1: the black shotgun points straight at the viewer, so it is foreshortened and lost against his black armour; a fire flash at his face on the shot
+s = R2['cyborg_bt_sup']
+a = s.index('Wind-up,'); b = s.index(' He moves like')
+R['cyborg_bt_sup'] = s[:a] + ('Wind-up, the first second: he bends his knees, shifts his weight onto one leg and with his free left hand pulls a compact shotgun with a bright silver barrel and a silver pump out of a hidden compartment that opens in the armour of his left thigh, his pistol held low in his right hand. '
+    'Release: he holds the shotgun at hip height with one hand, its whole length clearly visible against his body, aimed forward and a little to the side, and fires one heavy shot; the gun kicks back toward his shoulder and only a thin puff of gray smoke rolls out of the muzzle and thins out; there is no fire and no flash, the gun and his body never light up. '
+    'Recovery, the rest of the clip: he slides the shotgun back into his thigh armour, the compartment closes, he straightens up and settles into exactly the same pose as the first frame.') + s[b:]
+WHY['cyborg_bt_sup'] = 'take 1: black shotgun aimed at the viewer is foreshortened and lost against the black armour; a fire flash at his face on the shot'
 json.dump(R, open(os.path.join(HERE, 'round2_retakes_prompts.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 json.dump(WHY, open(os.path.join(HERE, 'round2_retakes_why.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print(len(R), 'retakes')
