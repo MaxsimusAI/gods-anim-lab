@@ -590,3 +590,37 @@ CLIP / CHECK / IDEA (skill section 3):
   halfway? does anything (beam, lightning, droplet) fly that the weapon does not make?
 - IDEA: variety per hero from the hero's gear (Cyborg: pistol / shotgun from the leg / eye laser; Beast: blades / shoulder
   rockets or a grenade; Liquidator: crosshair then shooting).
+
+## 2026-12-07 morning — task 279 round 2: ten clips re-shot after Maxim's TEST look (stand v145-v153)
+
+Order (the game's coordinator, from Maxim's «пересними ролики»): re-shoot exactly ten clips, BT only, one take each,
+retakes only for a named defect, at most two per clip, up to 1 500 more credits. Prompts `pipeline/r279/round2_prompts.json`
+(gen_round2.py), retakes `round2_retakes_prompts.json` with reasons in `round2_retakes_why.json` (gen_round2_retakes.py);
+job ids in `kling_tasks_0612.json` (98 jobs in all). Each clip was handed to the coordinator as soon as it was on the stand
+with its stand timing (`stand-timing-279.json`).
+
+| Clip | Takes | Used | Release frame, wf | What it is now | Defect left |
+| --- | --- | --- | --- | --- | --- |
+| cleopatra_bt_idle | 1 | 1 | - | stands upright, weight shift, staff planted; no crouch | - |
+| circe_bt_idle | 1 | 1 | - | upright, calm sway, lifts the goblet a little | - |
+| seeker_bt_sup | 1 | 1 | 8, idol eyes (0.62, 0.22) | raises the idol, two amber beams from its eyes go up; no shot | beams leave the top (by design) |
+| seeker_bt_hyp | 1 | 1 | 9, muzzle (0.16, 0.12) | pistol up, several shots in a row, braces | legs warm-tinted on the 2 shot frames |
+| cyborg_bt_sup | 2 | 2 | 13, shotgun muzzle (0.14, 0.19) | silver-barrel shotgun from the thigh, one shot, back into the thigh | - |
+| cyborg_bt_hyp | 1 | 1 | 8, visor (0.5, 0.17) | red visor laser sweeps side to side | faint red tint on the body, frames 8-9 |
+| redhood_bt_hyp | 1 | 1 | 13, flying hatchet (0.36, 0.06) | overhand throw, spins out of the top, caught on return (17) | two extra green-streak swings before the throw |
+| liquidator_bt_sup | 3 | 3 | 12, barrels (0.67, 0.5) | aims, red laser sight beam, short heavy burst | one big orange muzzle flash on 12, body lit (all 3 takes flashed) |
+| liquidator_bt_hyp | 2 | 2 | 9, throwing hand (0.25, 0.22) | grenades from the bandolier, two overhand throws (9, 14) | grenades fly out too fast to show on the sheet |
+| beast_bt_hyp | 1 | 1 | 8, launcher muzzle (0.72, 0.12) | shoulder launcher fires teal rockets up (8, 11, 14) | brief teal tint on launches; launcher appears in 2 frames |
+
+Rejected takes and why: cyborg_bt_sup take 1 (black shotgun aimed at the viewer, lost against the black armour; fire flash
+at the face); liquidator_bt_sup take 1 (fireball flash over the whole body), retake 1 (laser beam pointing at the floor, two
+flashes); liquidator_bt_hyp take 1 (one grenade only, then side-on). Beast: rockets worked in take 1, no grenade fallback.
+Cut: `bg: robust` + `desmoke: 1` for liquidator_bt_sup/hyp and cyborg_bt_sup (gray slab on a dark-jacket throw frame; gun
+smoke).
+
+Credits: round 2 = 14 jobs x 30 = 420 (10 takes + 4 retakes), none refused. Task 279 in all: 2 310 + 420 = 2 730 of the
+4 500 ceiling; account balance after the round 13 994.
+
+CHECK (for PATTERNS): a gun shot in Kling almost always comes with a muzzle flash, even with «never lights up with a
+flash», on a minigun in all three takes; on pistols and the shotgun the phrase held. A dark gun aimed at the viewer is
+foreshortened and disappears on dark armour - have it held across the body, silver parts named.

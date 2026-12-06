@@ -38,6 +38,13 @@ Clip and game effect are tracked separately. "12.11 take" = the sheet under `ass
   Cleopatra strike staff almost level ~0.5 s; Queen of Hearts gown cropped by the 180-px frame; idles of Cleopatra, Circe,
   Cat Thief still measure "legs dead/frozen"; no fresh-eyes reviewer agent was run in this task (the executor reviewed the
   raw grids, the cut sheets and the release frames himself); stand effects of the heroes are the generic FX2 path.
+- Round 2 (07.12 morning, stand v145-v153), after Maxim's TEST look: re-shot and published Cleopatra idle, Circe idle,
+  Seeker super (idol beams) and ult (upward shots), Cyborg super (thigh shotgun) and ult (visor laser), Red Riding Hood ult
+  (thrown hatchet caught on return), Liquidator super (laser sight + burst) and ult (grenades), Beast ult (shoulder
+  rockets); each handed to the coordinator with stand timing. Table, release frames and defects in LOG.md 07.12 morning.
+  Kling round 2: 14 jobs, 420 credits; task total 2 730 of 4 500. Open: big muzzle flash on Liquidator super frame 12
+  (two retakes used); small light tints on Seeker ult, Cyborg ult, Beast ult shot frames; the other items of Maxim's list
+  (damage on supers, melee leaps, links between action and damage, no stray lightning) are game effects for the coordinator.
 - Source videos: in the Kling history (ids in `pipeline/r279/kling_tasks_0612.json`); working copies only on the executor's machine.
 
 ## Higher goddesses (page higher.html), 27.11
