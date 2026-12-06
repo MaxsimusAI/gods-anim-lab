@@ -428,6 +428,30 @@
    "id": "AWMMToHZdMtBlhUErKP04TAIe0ffrh9cze7X4hyzGIgN_mjWi7yUqiFPpEtFQHIhBerRy7xG",
    "at": "2026-12-07 00:22",
    "note": "take4 (new move: horizontal sweep, after three refusals)"
+  },
+  {
+   "clip": "seeker_bt_atk",
+   "id": "Aezt1tjCVwK2dKQ_4veqHcnFrc_u8EnM6At5tLw_cft1N9IM4CL5zMxWZYUnpRo9fjOeDfQo",
+   "at": "2026-12-07 00:38",
+   "note": "retake1 (white muzzle flash over the face)"
+  },
+  {
+   "clip": "cyborg_bt_atk",
+   "id": "AeZs-blL59FqERJSSIt-rSTZrXQ66753f4PbqdsmBXmuE3kAw9GbMJHDo46TXpYfWOs1-biB",
+   "at": "2026-12-07 00:38",
+   "note": "retake1 (starburst flash over head)"
+  },
+  {
+   "clip": "cyborg_bt_sup",
+   "id": "AQf9QuDvsFWzrRtvLdfcBAcTCHEXEM2QVtD_7NZ5hNl2yflWQsixtPO8CMP01Fm42wykDTce",
+   "at": "2026-12-07 00:38",
+   "note": "retake1 (starburst flash over body)"
+  },
+  {
+   "clip": "cyborg_bt_hyp",
+   "id": "AZMsBfWmDl7ssFDSYzrD65BCFdj7FgV6En-cBBGhmVSOpojOJf0nZ99_bQoYoLWyCnYGHLx7",
+   "at": "2026-12-07 00:38",
+   "note": "retake1 (starburst flash over body)"
   }
  ]
 }
