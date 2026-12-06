@@ -433,5 +433,9 @@
 "mulan_bt_idle": "new",
 "mulan_bt_atk": "new",
 "mulan_bt_sup": "new",
-"mulan_bt_hyp": "new"
+"mulan_bt_hyp": "new",
+"redhood_bt_idle": "new",
+"redhood_bt_atk": "new",
+"redhood_bt_sup": "new",
+"redhood_bt_hyp": "new"
 }
