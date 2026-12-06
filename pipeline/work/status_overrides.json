@@ -453,5 +453,9 @@
 "seeker_bt_idle": "new",
 "seeker_bt_atk": "new",
 "seeker_bt_sup": "new",
-"seeker_bt_hyp": "new"
+"seeker_bt_hyp": "new",
+"cyborg_bt_idle": "new",
+"cyborg_bt_atk": "new",
+"cyborg_bt_sup": "new",
+"cyborg_bt_hyp": "new"
 }
