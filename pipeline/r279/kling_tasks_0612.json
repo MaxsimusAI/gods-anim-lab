@@ -464,6 +464,48 @@
    "id": "AY32L5BNmaGQLkxEk9YuXGDhpQ6ICfQmM4-4DJGYr3ZDPto-baURe0QQLYOb0XGBzVl7T2s2",
    "at": "2026-12-07 00:58",
    "note": "retake1 (white flash ~8 frames on the cut sheet)"
+  },
+  {
+   "clip": "joan_bt_idle",
+   "id": "AayHBsvHmMLBzay0Nl9RRjoiv8LSIfA3JolE6AplY3ensf5ALxd486YsP-xs61jrnGVotbSL",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "redhood_bt_idle",
+   "id": "ARwSCgXe7IwGF780ORSZYQlUKdrb-HEyTmtaKz5XcdbneMPYLDyzhDr3HY_lW-rS7NKigrXB",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "catthief_bt_idle",
+   "id": "AbsJk5UfqQ1vdAQ1w1WPEUwp6ZzgBCAZI9hl-hAm-B8VLPmYB9zpoFngXzABwC_PhlncIeua",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "beast_bt_idle",
+   "id": "ASQpDjgpaFaqPUIldG1wdqKqAS9BzcPQlhoshyQm44rugZOu7SuYUKHtGTnJ4cWbnImPGkpT",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "cyborg_bt_idle",
+   "id": "AfnhNqWgwJLjkS25VJtWiHEq4axjJ_KtQ7Qb36ptYgghSFI2OWVJBXVNvC42rMfXIg1sw-01",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "cleopatra_bt_idle",
+   "id": "AR8ggBAbG-Q1VUSfgkKk9d0AbtApNP8QVZB6zgF8xrAjsyNbFNq1TxOnfVOwErzpurC35KWl",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "circe_bt_idle",
+   "id": "AVqbNj0tePunGCPHERzCvIl7KWvgEs1k0HKHYRKUX-uOyPE3HSABqhgIwNnuj7tFIVa1PIoc",
+   "at": "2026-12-07 01:00",
+   "note": "retake1 (idle frozen/legs dead by sheet_motion)"
   }
  ]
 }

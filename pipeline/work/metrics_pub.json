@@ -49497,5 +49497,272 @@
    "tone aligned: inliers 472 px 267852 corr 0.998 curve 40/80/124/170/210 -> [39, 80, 126, 174, 213] sat [1.0, 1.0]"
   ],
   "byEye": true
+ },
+ "liquidator_bt_idle": {
+  "id": "liquidator_bt_idle",
+  "srcRes": "724x1272",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.474,
+   0.412
+  ],
+  "maxDiff": 26.43,
+  "fig": {
+   "top": 0.0584,
+   "foot": 0.9897,
+   "ax": 0.4741
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 91,
+  "bodyPx": 198,
+  "bodyPxF": 198.37,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 66,
+   "ramPct": 44
+  },
+  "mob": {
+   "file": "liquidator-bt-idle-mob.webp",
+   "w": 105,
+   "h": 213,
+   "kb": 233.8,
+   "ramMb": 2.13
+  },
+  "lite": {
+   "file": "liquidator-bt-idle-lite.webp",
+   "w": 74,
+   "h": 149,
+   "kb": 141.4,
+   "ramMb": 1.05
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 775 px 259399 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 126, 173, 214] sat [1.0, 1.0]"
+  ]
+ },
+ "liquidator_bt_atk": {
+  "id": "liquidator_bt_atk",
+  "srcRes": "724x1272",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 11,
+  "rel": 0.458,
+  "wpt": [
+   0.103,
+   -0.555
+  ],
+  "wf": [
+   0.62,
+   0.47
+  ],
+  "maxDiff": 48.98,
+  "fig": {
+   "top": 0.0581,
+   "foot": 0.9838,
+   "ax": 0.4386
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 90,
+  "bodyPx": 198,
+  "bodyPxF": 198.1,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 99,
+   "ramPct": 58
+  },
+  "mob": {
+   "file": "liquidator-bt-atk-mob.webp",
+   "w": 113,
+   "h": 214,
+   "kb": 220.8,
+   "ramMb": 2.31
+  },
+  "lite": {
+   "file": "liquidator-bt-atk-lite.webp",
+   "w": 79,
+   "h": 150,
+   "kb": 121.8,
+   "ramMb": 1.13
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 840 px 259417 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 126, 173, 214] sat [1.0, 1.0]"
+  ],
+  "byEye": true
+ },
+ "liquidator_bt_sup": {
+  "id": "liquidator_bt_sup",
+  "srcRes": "724x1272",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 9,
+  "rel": 0.375,
+  "wpt": [
+   0.032,
+   -0.426
+  ],
+  "wf": [
+   0.52,
+   0.58
+  ],
+  "maxDiff": 36.52,
+  "fig": {
+   "top": 0.0571,
+   "foot": 0.9673,
+   "ax": 0.4671
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 90,
+  "bodyPx": 198,
+  "bodyPxF": 198.42,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 99,
+   "ramPct": 72
+  },
+  "mob": {
+   "file": "liquidator-bt-sup-mob.webp",
+   "w": 119,
+   "h": 218,
+   "kb": 227.8,
+   "ramMb": 2.47
+  },
+  "lite": {
+   "file": "liquidator-bt-sup-lite.webp",
+   "w": 83,
+   "h": 153,
+   "kb": 126.5,
+   "ramMb": 1.21
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 786 px 259371 corr 0.999 curve 40/80/124/170/210 -> [40, 81, 126, 173, 213] sat [1.0, 1.0]"
+  ],
+  "byEye": true
+ },
+ "liquidator_bt_hyp": {
+  "id": "liquidator_bt_hyp",
+  "srcRes": "724x1272",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 11,
+  "rel": 0.458,
+  "wpt": [
+   0.019,
+   -0.685
+  ],
+  "wf": [
+   0.5,
+   0.35
+  ],
+  "maxDiff": 34.48,
+  "fig": {
+   "top": 0.0582,
+   "foot": 0.9855,
+   "ax": 0.467
+  },
+  "defects": [],
+  "crop": null,
+  "ho": {
+   "top": [
+    [
+     9,
+     0.503,
+     0.33
+    ],
+    [
+     10,
+     0.506,
+     0.93
+    ],
+    [
+     11,
+     0.514,
+     1.0
+    ],
+    [
+     12,
+     0.515,
+     1.0
+    ],
+    [
+     13,
+     0.514,
+     1.0
+    ],
+    [
+     14,
+     0.502,
+     1.0
+    ],
+    [
+     15,
+     0.484,
+     1.0
+    ],
+    [
+     16,
+     0.495,
+     0.09
+    ]
+   ],
+   "col": "#fe948b"
+  },
+  "q": 83,
+  "bodyPx": 198,
+  "bodyPxF": 198.44,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 98,
+   "ramPct": 55
+  },
+  "mob": {
+   "file": "liquidator-bt-hyp-mob.webp",
+   "w": 116,
+   "h": 214,
+   "kb": 216.1,
+   "ramMb": 2.37
+  },
+  "lite": {
+   "file": "liquidator-bt-hyp-lite.webp",
+   "w": 81,
+   "h": 150,
+   "kb": 119.6,
+   "ramMb": 1.16
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 813 px 259436 corr 0.999 curve 40/80/124/170/210 -> [40, 81, 126, 173, 213] sat [1.003, 1.0]"
+  ],
+  "byEye": true
  }
 }

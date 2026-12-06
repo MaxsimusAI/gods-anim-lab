@@ -457,5 +457,9 @@
 "cyborg_bt_idle": "new",
 "cyborg_bt_atk": "new",
 "cyborg_bt_sup": "new",
-"cyborg_bt_hyp": "new"
+"cyborg_bt_hyp": "new",
+"liquidator_bt_idle": "new",
+"liquidator_bt_atk": "new",
+"liquidator_bt_sup": "new",
+"liquidator_bt_hyp": "new"
 }
