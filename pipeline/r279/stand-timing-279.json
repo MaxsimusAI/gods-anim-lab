@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=143",
+ "stand": "http://localhost:8766/app.js?v=145",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -22,7 +22,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "cleopatra-bt-atk-mob.webp?k=132",
+     "src": "cleopatra-bt-atk-mob.webp?k=145",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -44,7 +44,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "cleopatra-bt-atk-mob.webp?k=132",
+     "src": "cleopatra-bt-atk-mob.webp?k=145",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -84,7 +84,7 @@
      "dur": 1.5,
      "rel": 0.5,
      "impact": 12,
-     "src": "cleopatra-bt-sup-mob.webp?k=132",
+     "src": "cleopatra-bt-sup-mob.webp?k=145",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -106,7 +106,7 @@
      "dur": 1.5,
      "rel": 0.5,
      "impact": 12,
-     "src": "cleopatra-bt-sup-mob.webp?k=132",
+     "src": "cleopatra-bt-sup-mob.webp?k=145",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -146,7 +146,7 @@
      "dur": 1.5,
      "rel": 0.5,
      "impact": 12,
-     "src": "cleopatra-bt-hyp-mob.webp?k=132",
+     "src": "cleopatra-bt-hyp-mob.webp?k=145",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -166,7 +166,7 @@
      "dur": 1.5,
      "rel": 0.5,
      "impact": 12,
-     "src": "cleopatra-bt-hyp-mob.webp?k=132",
+     "src": "cleopatra-bt-hyp-mob.webp?k=145",
      "ns": true,
      "prev": false,
      "sheetT": {

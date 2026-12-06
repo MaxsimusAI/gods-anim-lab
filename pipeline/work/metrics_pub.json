@@ -46128,45 +46128,45 @@
   ],
   "wf": [
    0.5,
-   0.413
+   0.414
   ],
-  "maxDiff": 27.27,
+  "maxDiff": 21.25,
   "fig": {
-   "top": 0.059,
+   "top": 0.0598,
    "foot": 0.991,
    "ax": 0.5
   },
   "defects": [],
   "crop": null,
   "ho": null,
-  "q": 90,
+  "q": 91,
   "bodyPx": 198,
-  "bodyPxF": 197.58,
+  "bodyPxF": 198.35,
   "v": 21,
   "live": {
    "key": "idle",
    "kb": 356.4,
    "ramMb": 4.895,
-   "kbPct": 97,
+   "kbPct": 100,
    "ramPct": 45
   },
   "mob": {
    "file": "cleopatra-bt-idle-mob.webp",
    "w": 108,
-   "h": 212,
-   "kb": 347.1,
-   "ramMb": 2.18
+   "h": 213,
+   "kb": 356.1,
+   "ramMb": 2.19
   },
   "lite": {
    "file": "cleopatra-bt-idle-lite.webp",
    "w": 76,
-   "h": 148,
-   "kb": 195.7,
-   "ramMb": 1.07
+   "h": 149,
+   "kb": 193.9,
+   "ramMb": 1.08
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 1019 px 343915 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.075, 1.04]"
+   "tone aligned: inliers 1037 px 343959 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.073, 1.039]"
   ]
  },
  "cleopatra_bt_sup": {
