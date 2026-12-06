@@ -441,5 +441,9 @@
 "heartqueen_bt_idle": "new",
 "heartqueen_bt_atk": "new",
 "heartqueen_bt_sup": "new",
-"heartqueen_bt_hyp": "new"
+"heartqueen_bt_hyp": "new",
+"beast_bt_idle": "new",
+"beast_bt_atk": "new",
+"beast_bt_sup": "new",
+"beast_bt_hyp": "new"
 }
