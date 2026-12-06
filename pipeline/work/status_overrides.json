@@ -445,5 +445,9 @@
 "beast_bt_idle": "new",
 "beast_bt_atk": "new",
 "beast_bt_sup": "new",
-"beast_bt_hyp": "new"
+"beast_bt_hyp": "new",
+"hippolyta_bt_idle": "new",
+"hippolyta_bt_atk": "new",
+"hippolyta_bt_sup": "new",
+"hippolyta_bt_hyp": "new"
 }

@@ -48644,5 +48644,340 @@
   "tone": [
    "tone aligned: inliers 743 px 217837 corr 0.996 curve 40/80/124/170/210 -> [40, 81, 127, 174, 214] sat [1.027, 1.02]"
   ]
+ },
+ "hippolyta_bt_idle": {
+  "id": "hippolyta_bt_idle",
+  "srcRes": "780x1152",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.529,
+   0.413
+  ],
+  "maxDiff": 35.92,
+  "fig": {
+   "top": 0.0594,
+   "foot": 0.9905,
+   "ax": 0.529
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 84,
+  "bodyPx": 198,
+  "bodyPxF": 198.32,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 99,
+   "ramPct": 52
+  },
+  "mob": {
+   "file": "hippolyta-bt-idle-mob.webp",
+   "w": 125,
+   "h": 213,
+   "kb": 351.4,
+   "ramMb": 2.54
+  },
+  "lite": {
+   "file": "hippolyta-bt-idle-lite.webp",
+   "w": 88,
+   "h": 149,
+   "kb": 194.1,
+   "ramMb": 1.25
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1459 px 312976 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.036, 1.039]"
+  ]
+ },
+ "hippolyta_bt_atk": {
+  "id": "hippolyta_bt_atk",
+  "srcRes": "780x1152",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 10,
+  "rel": 0.417,
+  "wpt": [
+   0.283,
+   -0.485
+  ],
+  "wf": [
+   0.858,
+   0.553
+  ],
+  "maxDiff": 57.6,
+  "fig": {
+   "top": 0.0887,
+   "foot": 0.9908,
+   "ax": 0.5006
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "T",
+  "ho": {
+   "top": [
+    [
+     9,
+     0.613,
+     0.14
+    ],
+    [
+     10,
+     0.91,
+     0.36
+    ],
+    [
+     16,
+     0.089,
+     0.36
+    ],
+    [
+     17,
+     0.04,
+     0.16
+    ],
+    [
+     18,
+     0.664,
+     0.32
+    ],
+    [
+     19,
+     0.69,
+     0.08
+    ]
+   ],
+   "left": [
+    [
+     11,
+     0.803,
+     0.19
+    ],
+    [
+     15,
+     0.687,
+     0.21
+    ],
+    [
+     16,
+     0.21,
+     0.36
+    ],
+    [
+     17,
+     0.044,
+     0.18
+    ]
+   ],
+   "right": [
+    [
+     10,
+     0.329,
+     0.68
+    ],
+    [
+     11,
+     0.402,
+     0.09
+    ]
+   ],
+   "col": "#ffa14e"
+  },
+  "q": 63,
+  "bodyPx": 198,
+  "bodyPxF": 198.46,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 99,
+   "ramPct": 83
+  },
+  "mob": {
+   "file": "hippolyta-bt-atk-mob.webp",
+   "w": 157,
+   "h": 220,
+   "kb": 220.1,
+   "ramMb": 3.29
+  },
+  "lite": {
+   "file": "hippolyta-bt-atk-lite.webp",
+   "w": 110,
+   "h": 154,
+   "kb": 122.3,
+   "ramMb": 1.62
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1471 px 312152 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 214] sat [1.036, 1.037]"
+  ]
+ },
+ "hippolyta_bt_sup": {
+  "id": "hippolyta_bt_sup",
+  "srcRes": "780x1152",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 10,
+  "rel": 0.417,
+  "wpt": [
+   0.122,
+   -0.581
+  ],
+  "wf": [
+   0.643,
+   0.449
+  ],
+  "maxDiff": 51.55,
+  "fig": {
+   "top": 0.0618,
+   "foot": 0.9859,
+   "ax": 0.4818
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 64,
+  "bodyPx": 199,
+  "bodyPxF": 198.68,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 99,
+   "ramPct": 90
+  },
+  "mob": {
+   "file": "hippolyta-bt-sup-mob.webp",
+   "w": 150,
+   "h": 215,
+   "kb": 228.4,
+   "ramMb": 3.08
+  },
+  "lite": {
+   "file": "hippolyta-bt-sup-lite.webp",
+   "w": 105,
+   "h": 150,
+   "kb": 123.6,
+   "ramMb": 1.5
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1458 px 312490 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 214] sat [1.038, 1.039]"
+  ]
+ },
+ "hippolyta_bt_hyp": {
+  "id": "hippolyta_bt_hyp",
+  "srcRes": "780x1152",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 10,
+  "rel": 0.417,
+  "wpt": [
+   0.329,
+   -0.528
+  ],
+  "wf": [
+   0.916,
+   0.514
+  ],
+  "maxDiff": 75.3,
+  "fig": {
+   "top": 0.0887,
+   "foot": 0.9908,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "TB",
+  "ho": {
+   "top": [
+    [
+     9,
+     0.446,
+     0.22
+    ],
+    [
+     10,
+     0.752,
+     0.6
+    ],
+    [
+     19,
+     0.694,
+     0.14
+    ]
+   ],
+   "bottom": [
+    [
+     10,
+     0.684,
+     1.0
+    ],
+    [
+     11,
+     0.549,
+     1.0
+    ]
+   ],
+   "right": [
+    [
+     10,
+     0.614,
+     1.0
+    ],
+    [
+     11,
+     0.963,
+     0.12
+    ]
+   ],
+   "col": "#ffc293"
+  },
+  "q": 62,
+  "bodyPx": 198,
+  "bodyPxF": 198.46,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 96,
+   "ramPct": 77
+  },
+  "mob": {
+   "file": "hippolyta-bt-hyp-mob.webp",
+   "w": 157,
+   "h": 220,
+   "kb": 211.5,
+   "ramMb": 3.29
+  },
+  "lite": {
+   "file": "hippolyta-bt-hyp-lite.webp",
+   "w": 110,
+   "h": 154,
+   "kb": 115.3,
+   "ramMb": 1.62
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1443 px 312083 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 127, 173, 214] sat [1.038, 1.038]"
+  ]
  }
 }
