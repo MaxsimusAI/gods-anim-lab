@@ -8,7 +8,7 @@ status: new (published on the stand, waits for his look on TEST)
 type: idle
 idea: weight from leg to leg, breathing, the weapon low, cloth and hair follow
 legs: weight shift from leg to leg
-takes: take1 AeVowUTO73…
+takes: take1 AeVowUTO73… · retake1 (idle frozen/legs dead by sheet_motion) AayHBsvHmM…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet
 

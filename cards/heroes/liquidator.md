@@ -38,6 +38,6 @@ type: self
 idea: roars; red seams of hot metal over his skin, the steel half of his face and eye blaze red (the steel skeleton of the skill)
 wf: chest
 legs: crouch, rises
-takes: take1 AXEHOgf0Pw…
+takes: take1 AXEHOgf0Pw… · retake1 (lens-flare streak at the eye) AaKBtNbINq… (rejected: eye streak still there and the gun flashes; the published take 1 stays)
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet

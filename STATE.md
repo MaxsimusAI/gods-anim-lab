@@ -15,7 +15,29 @@ Clip and game effect are tracked separately. "12.11 take" = the sheet under `ass
   "existing" with isNewGod; stand-only skill copies, generic FX2). Cards `cards/heroes/`, prompts and job ids `pipeline/r279/`,
   notes for Maxim `pipeline/r279/notes279.json`, release frames read by eye `pipeline/r279/byeye.json`, stand timing for the
   game's importer `pipeline/r279/stand-timing-279.json` (merged per published hero).
-- Status: all hero clips "new" (wait for his look on TEST). Published per hero - see the commits "279:".
+- Status 07.12 (stand v144): all 48 hero clips published, status "new" (wait for his look on TEST); every hero handed to
+  the game coordinator with its stand timing. Sheet frame and weight vs the MEDIAN live sheet of the slot (file % / memory %;
+  the heroes have no live sheet of their own):
+- cleopatra: idle 108x212 97%/45%; atk 143x220 99%/76%; sup 144x220 100%/88%; hyp 144x220 96%/71%
+- joan: idle 116x213 98%/48%; atk 151x220 100%/80%; sup 136x214 96%/81%; hyp 151x220 98%/74%
+- seeker: idle 114x214 82%/48%; atk 122x220 99%/64%; sup 119x214 99%/71%; hyp 132x215 100%/63%
+- cyborg: idle 88x215 61%/37%; atk 102x220 90%/54%; sup 91x213 81%/54%; hyp 104x220 90%/51%
+- redhood: idle 127x213 88%/53%; atk 142x220 93%/75%; sup 136x214 100%/81%; hyp 142x220 92%/70%
+- hippolyta: idle 125x213 99%/52%; atk 157x220 99%/83%; sup 150x215 99%/90%; hyp 157x220 96%/77%
+- liquidator: idle 105x213 66%/44%; atk 113x214 99%/58%; sup 119x218 99%/72%; hyp 116x214 98%/55%
+- mulan: idle 131x214 91%/55%; atk 146x220 98%/77%; sup 146x219 96%/89%; hyp 146x220 96%/71%
+- heartqueen: idle 156x213 99%/65%; atk 180x220 100%/95%; sup 180x214 99%/107%; hyp 180x220 100%/88%
+- circe: idle 107x212 99%/44%; atk 131x220 99%/69%; sup 120x213 100%/71%; hyp 133x212 98%/63%
+- catthief: idle 96x212 78%/40%; atk 114x220 99%/60%; sup 114x213 100%/67%; hyp 114x214 99%/54%
+- beast: idle 125x215 93%/52%; atk 162x220 98%/86%; sup 163x220 98%/99%; hyp 162x220 100%/79%
+- Kling: 84 jobs, 77 charged = 2 310 credits of the 3 000 budget (7 copyright refusals refunded: Hippolyta x5, Mulan idle x1,
+  Hippolyta super x1 counted among the five). Rejected/kept-old: Liquidator ult retake (eye streak + gun flash), Cleopatra idle
+  retake (same as take 1).
+- Open, executor's own findings (no remark of Maxim yet): single-frame white muzzle flashes on Seeker atk, Cyborg atk/hyp,
+  Liquidator atk; Liquidator ult has a horizontal red streak at the eye; Cat Thief ult long violet streaks across the frame;
+  Cleopatra strike staff almost level ~0.5 s; Queen of Hearts gown cropped by the 180-px frame; idles of Cleopatra, Circe,
+  Cat Thief still measure "legs dead/frozen"; no fresh-eyes reviewer agent was run in this task (the executor reviewed the
+  raw grids, the cut sheets and the release frames himself); stand effects of the heroes are the generic FX2 path.
 - Source videos: in the Kling history (ids in `pipeline/r279/kling_tasks_0612.json`); working copies only on the executor's machine.
 
 ## Higher goddesses (page higher.html), 27.11
