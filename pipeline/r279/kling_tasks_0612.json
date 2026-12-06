@@ -513,6 +513,66 @@
    "at": "2026-12-07 01:10",
    "note": "retake1 (lens-flare streak at the eye)",
    "result": "rejected: eye streak still there and the gun flashes; the published take 1 stays"
+  },
+  {
+   "clip": "cleopatra_bt_idle",
+   "id": "ATFIDPlWZRLs67VqPXrCwwdK0p4v606TnphbSp4kD7XLc2OoHdKB2TDwXqy5kk4tRlUaXZhb",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "circe_bt_idle",
+   "id": "AdWmTQhKfymrKvBBja5Xs1-BOGHcCs7otxcQBKFZaxj7NYm69u9X2CUGgFMsJ6GXO47LUpG4",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "seeker_bt_sup",
+   "id": "AWi4kxr-QUYlEeG2KHCokB3SKQ1cvvTpVibQ6m0ZSfphQrS6_WHK7ekGfaHUS1MIICkb6HDg",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "seeker_bt_hyp",
+   "id": "ARhSsPTgkWmI6YFJQ07HxOhIRdV4YRU80J9ZYTSS7NmgF4IFEi5jAOnBpgEkJcfHgwl_Nv8Z",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "cyborg_bt_sup",
+   "id": "AR-2yId7n5GMPPLDnSU3fafN2r2VEtcVv7iuo1tHZbOl1DdCzpTmR25KmpyHOXPqvNJhKi97",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "cyborg_bt_hyp",
+   "id": "AakIpPHUZ33FUezkw7K-gcq361NM8m4U-4FHYpaqBOolKQS1hp-I1nrxS4PqNdCk9svvQ0BM",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "redhood_bt_hyp",
+   "id": "AUGVKseZj9xKW8CubT45oZ851Um_Xb9cHUHB6tvOIMKCY7hyd67HcalR_X_YFKCxP9umCKtm",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "liquidator_bt_sup",
+   "id": "AfksMFppTvzCRd7I4dCbVk0BFMubPLwapjx5dx5muQ7_Z5I2CqkW5eaFu2YPYPQExuu_fv1k",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "liquidator_bt_hyp",
+   "id": "AUpg9LtI1tzxAYKL7dT5EoxlgKWZRwOns2t1KpgUO0n-3R2OFVYh4l2EMWv9BZfRHKY6nnxS",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
+  },
+  {
+   "clip": "beast_bt_hyp",
+   "id": "AUtMHpCRoh9MEg-3TJJdW6t-Zam6j21h2T6inzfAEJed9wal5oyPTgfolF8SKlFyltSkJkNZ",
+   "at": "2026-12-07 04:45",
+   "note": "round2 take1 (Maxim on TEST 07.12)"
   }
  ]
 }

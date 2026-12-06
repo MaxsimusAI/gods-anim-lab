@@ -535,3 +535,58 @@ Done by the executor (no remark of Maxim yet):
   gray smoke … the gun never lights up with a flash» removed them on Cyborg's super and cut them to single frames elsewhere
   (proposal for PATTERNS: this phrase for blank shots). Gray background slabs on red/green glow frames (Cleopatra, Cat Thief,
   Mulan, Queen of Hearts strikes, Beast super) were removed by re-cutting with `"bg": "robust"` + `"desmoke"`.
+
+## 07.12.2026 — Maxim on TEST about the twelve genre heroes (task 279), verbatim
+
+«Так, я диктую, ты записываешь, а потом исправляешь. У Клеопатры в ожидании не должно быть приседа. Она странно приседает. Супер, я не уверен, что он должен просто только бафать. Как будто мы же договаривались, у нас всегда еще какой-то урон должен наноситься на случай того, что если бог останется 1 на 1, а вот если 2 Клеопатры друг против друга останутся и будут бить только суперударами, у нас бесконечный бой, где никто никогда не сможет победить, потому что друг другу урон не наносят. Это поправить. У Жанны почему-то удара нету, почему-то у него какая-то молния вылетает. Она же должна прыгать к врагу и рубить. Она вроде как прыгает, но почему-то на середине останавливается и возвращается назад, и какой-то луч летит. Это непонятно. Супер удар у нее то же самое, должен урон какой-то быть. Ульта плохо, потому что нету связи между тем, что делает бог, и тем, что у противника урон потом появляется. Именно в программных эффектах. Искательнице должно несколько пуль вылетать. Она же много раз стреляет. Пускай это там несколько, не знаю, 3 пули или сколько она там делает. Вылетают. У супера что-то странное. Она приседает, сначала стреляет, потом еще отдельно лучи появляются. Почему лучи появляются, не очень понятно. То есть выстрел уже есть, зачем лучи? Ульта тоже плохо, потому что ничем не отличается от супера. И там, может, тогда разное должно быть. Может, супер лучи запускает, а ульта она стреляет. И анимации какие-то дерганые. Не успела присесть, и тут же резко встала. Вообще не нравится. Киборг. Непонятно, почему молниями стреляет, если у него пистолет, опять же. И все однообразно почему-то. Почему не может быть разных анимаций? Почему он в одном варианте просто он может же стрелять, в другом варианте он может, там, не знаю, из ноги дробовик достать. Это же киборг. И выстрелить дробовиком. В ульте из лазера выстрелить, из глаз. Это не нравится. Шапочка не нравится, что она машет топором, а летит потом какая-то маленькая капелька. Пусть она прыгает к врагу и ударяет. Супер тоже не нравится, что просто урон не наносится. Должен урон наноситься. Ульта тоже непонятно, что делать. Приседает, и потом опять капельки какие-то разлетаются. Выглядит дешево и некрасиво. Тоже надо что-то с этим сделать. Ипполита. То же самое. Проблема, как у Жанны. Почему на полпути останавливается, возвращается назад, и почему-то молния летит. Если у него удар, пускай она, как и все другие герои ближнего боя, к противнику, и там его ударяет. Супер. То же самое. Проблема. Нету урона. Должен быть урон. Ульта тоже нету никакой связи. Она бьет в землю, на врагах взрывы. А если все так будут делать, как мне понять, кто кого вообще ударяет? У нас всегда должна быть связь между анимацией удара и нанесением урона. Ликвидатор. Непонятно, зачем дергается, прыгается, потом возвращается назад и стреляет ротом. Он может на месте стоять. Не знаю, зачем он дергается. И там много пуль надо. И лучше это массовый урон. Красивее, у него уже пулемет. Супер тоже слишком похож на... То есть у него 2 раза он просто пулеметом стреляет. Надо что-то придумать. Можно придумать какой-нибудь прицел типа появляется. И он стреляет. Как-то необычно может. И ульта тоже должна наносить урон. Не знаю, из глаза, пусть лазером стреляет. Или что-то еще, может, что-то другое придумать. Мулан тоже непонятно, почему-то на полпути останавливается до противника. И какие-то лучи летят. Причем здесь лучи? Мы так не делаем никогда. Зачем ты так сделал? Я не понимаю. У кучи героев. Супер тоже должен наносить урон. Ульты тоже нету никакой связи между уроном. Тоже ужасно. Королева червей обычный, окей. Супер почти окей. Вот опять эти молнии непонятные появляются. Дешевый программный эффект, мы его не используем. В ульте тоже такая же молния, непонятно. Непонятно, почему это дублируется. То есть вылетает фаербол и потом еще молния. Как будто 2 удара каждый раз наносится. Цирцея. Ожидание не нравится переделать. Обычно окей. Супер тоже нет никакой связи. Покрутила, на противнике что-то появилось. И урона опять нету. Ульта вроде еще окей. Кошка. Тоже непонятно. На полпути останавливается. Прыгает, на полпути останавливается, возвращается назад. И потом какой-то луч непонятно. Если у нее удары есть ближнего боя, пускай к противнику прыгает и бьет. Супер тоже должен наносить урон. Ульта тоже плохо. Она что-то помахала у себя, стоя на противниках, урон появился. Непонятно. Зверь та же самая проблема. Почему-то не допрыгивает. С супером то же самое. Непонятная связь. С ультой тоже урон. Непонятно, что происходит. Нет никакого разнообразия. Везде одни замахи. Почему он там ракетами с плеча не может выстрелить? Не знаю, гранату кинуть. Разнообразие надо, а не однообразие. Вот, переделай, пересними ролики. Все поправь. Залей на тест. Свежим взглядом все проверь. Я спать утром встану, проверю.»
+
+What he saw → what he wants (game items, from the game's `work/tasks/279-genre-heroes-ingame/qa.md`):
+
+| # | Hero | Slot | Remark | Fix |
+| --- | --- | --- | --- | --- |
+| 1 | Cleopatra | idle | strange crouch in the idle | re-shoot the idle without a crouch |
+| 2 | Cleopatra | super | only a buff, no damage | add damage |
+| 3 | Joan | atk | no strike, a lightning flies; leaps, stops halfway, returns, a beam | full leap to the enemy and a sword strike, no beam |
+| 4 | Joan | super | no damage | add damage |
+| 5 | Joan | ult | no link between her action and the damage | effect that carries her light to the enemies |
+| 6 | Seeker | atk | several bullets (about 3) | three bullets from the pistol |
+| 7 | Seeker | super | crouch, shot, then separate beams | no beams; a different idea from the ult |
+| 8 | Seeker | ult | same as the super; jerky (crouch and up at once) | re-shoot; the super and the ult differ |
+| 9 | Cyborg | all | shoots lightning from a pistol; all three alike | atk pistol bullets; super shotgun from the leg; ult eye laser (re-shoot super and ult) |
+| 10 | Red Riding Hood | atk | swings the axe, a small droplet flies | melee: leaps to the enemy and strikes |
+| 11 | Red Riding Hood | super | no damage | add damage |
+| 12 | Red Riding Hood | ult | crouch, droplets fly, cheap | new idea and effect with a visible link |
+| 13 | Hippolyta | atk | like Joan: stops halfway, lightning | full leap and axe strike |
+| 14 | Hippolyta | super | no damage | add damage |
+| 15 | Hippolyta | ult | hits the ground, explosions on enemies, no link | visible link from her to the enemies |
+| 16 | Liquidator | atk | twitches, leaps and comes back, shoots | stands in place; many bullets; mass damage |
+| 17 | Liquidator | super | twice the same minigun burst | something unusual, e.g. a crosshair appears, then he shoots |
+| 18 | Liquidator | ult | must deal damage | e.g. an eye laser or another idea |
+| 19 | Mulan | atk | stops halfway, beams fly | full leap and sword strikes |
+| 20 | Mulan | super | no damage | add damage |
+| 21 | Mulan | ult | no link to the damage | visible link |
+| 22 | Queen of Hearts | atk | ok | keep |
+| 23 | Queen of Hearts | super | almost ok; a lightning appears | remove the lightning |
+| 24 | Queen of Hearts | ult | a fireball and then a lightning, two hits | one effect, one hit |
+| 25 | Circe | idle | does not like it | re-shoot the idle |
+| 26 | Circe | atk | ok | keep |
+| 27 | Circe | super | no link, no damage | visible link and damage |
+| 28 | Circe | ult | rather ok | keep |
+| 29 | Cat | atk | stops halfway, comes back, a beam | full leap and claw strike |
+| 30 | Cat | super | no damage | add damage |
+| 31 | Cat | ult | waves on her spot, damage appears on enemies | visible link |
+| 32 | Beast | atk | does not reach the enemy | full leap and blade strike |
+| 33 | Beast | super | no link | visible link |
+| 34 | Beast | ult | unclear what happens; all swings | new idea: shoulder rockets or a grenade, clip re-shot |
+
+CLIP / CHECK / IDEA (skill section 3):
+- CLIP: re-shoot (round 2, `pipeline/r279/round2_prompts.json`): Cleopatra idle (no crouch), Circe idle, Seeker super (light
+  from the idol, no shot) and ult (several upward shots, smooth wind-up, different from the super), Cyborg super (shotgun from
+  the leg armour) and ult (red eye/visor laser), Red Riding Hood ult (axe thrown overhand, caught on return), Liquidator super
+  (laser sight, deliberate aim, short heavy burst) and ult (grenades from the bandolier), Beast ult (shoulder rockets, else a
+  plasma grenade). The other items are game effects and skill numbers (the game's coordinator).
+- CHECK (proposed for PATTERNS, Maxim's words): does an idle crouch? does a ranged clip make the hit jerk «не успела
+  присесть, и тут же резко встала»? do the three actions of a hero look alike («везде одни замахи»)? does a melee hero stop
+  halfway? does anything (beam, lightning, droplet) fly that the weapon does not make?
+- IDEA: variety per hero from the hero's gear (Cyborg: pistol / shotgun from the leg / eye laser; Beast: blades / shoulder
+  rockets or a grenade; Liquidator: crosshair then shooting).
