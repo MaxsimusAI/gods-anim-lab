@@ -39174,6 +39174,41 @@ catch (err) {
 console.error('fx2 hg-elem.js', err);
 }
 
+
+/* task 279: genre heroes on the stand - generic FX2 path (NEWSTYLE + small SIG); the game draws its own effects */
+(() => {
+  const H = {
+    cleopatra: ['light', 'oracle', 'staff', false, '#ffd86b', { a: 'hex', s: 'buff', h: 'invuln' }],
+    joan: ['light', 'warrior', 'sword', true, '#ffe9a8', { a: 'melee', s: 'buff', h: 'smite' }],
+    seeker: ['light', 'ranger', 'gun', false, '#ffc46b', { a: 'shot', s: 'aoe', h: 'annihilate' }],
+    cyborg: ['light', 'ranger', 'gun', false, '#ff5a4d', { a: 'shot', s: 'strike', h: 'aoe' }],
+    redhood: ['earth', 'ranger', 'axe', false, '#6bff7a', { a: 'shot', s: 'curse', h: 'smite' }],
+    hippolyta: ['earth', 'warrior', 'axe', true, '#e0a040', { a: 'melee', s: 'buff', h: 'rage' }],
+    liquidator: ['earth', 'warrior', 'gun', false, '#ffb36b', { a: 'shot', s: 'multi', h: 'invuln' }],
+    mulan: ['fire', 'rogue', 'sword', true, '#ff5a3a', { a: 'melee', s: 'buff', h: 'annihilate' }],
+    heartqueen: ['fire', 'mage', 'staff', false, '#ff2d4b', { a: 'shot', s: 'aoe', h: 'execute' }],
+    circe: ['dark', 'hexer', 'staff', false, '#c060ff', { a: 'hex', s: 'freeze', h: 'curse' }],
+    catthief: ['dark', 'rogue', 'claw', true, '#d05aff', { a: 'melee', s: 'strike', h: 'multi' }],
+    beast: ['dark', 'rogue', 'claw', true, '#3fe8d8', { a: 'melee', s: 'multi', h: 'execute' }],
+  };
+  for (const id in H) {
+    const [el, role, weapon, melee, col, sp] = H[id];
+    SPEC[id] = { a: { fx: sp.a }, s: { fx: sp.s }, h: { fx: sp.h } };
+    NEWSTYLE[id] = { el, role, weapon, melee, proj: melee ? 'orb' : 'orb', col };
+    const a = melee ? {
+      col, core: '#ffffff',
+      lunge(F, e) {
+        F.st.playAnim(e.u, 'atk', REL_MELEE);
+        F.atkGlowNew(e.u);
+        const fly = Math.max(.08, T_MELEE - REL_MELEE);
+        F.at(F.relDt('atk', REL_MELEE), () => F.slashWave(F.wp('a'), F.tc(e.tgt, .45), fly, { col, core: '#ffffff', R: 22 }));
+      },
+    } : { col, cast: shootA({ col, trail: col, flashR: 10 }) };
+    SIG[id] = { motif: 'sparks', a, s: { col, blessCol: col, shieldCol: col }, h: { col, skyCol: '#0a0610', shieldCol: col, blessCol: col } };
+  }
+  // the minigun shoots from his place (warrior in the sim, ranged in the clip)
+  BR.NOLEAP_NEW.add('liquidator');
+})();
 /* === 10 BESPOKE TURNKEY GODS FOR FX2 («КУЗНИЦА») === */
 (() => {
   Object.assign(SPEC, {

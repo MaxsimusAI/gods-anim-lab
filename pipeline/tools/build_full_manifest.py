@@ -587,6 +587,54 @@ def build_new10_entry(gid):
     }
 
 
+# task 279 (06.12.2026): twelve genre heroes, Битва титанов style only. They are not in the live game yet: group "existing"
+# (so that the game's stand survey and import tool see them), isNewGod (the left arena shows the static game picture).
+_H279 = os.path.join(HERE, "heroes_279.json")
+HEROES279 = json.load(open(_H279, encoding="utf-8")) if os.path.exists(_H279) else {}
+HEROES279 = {k: v for k, v in HEROES279.items() if k in KLING["gods"]}   # only heroes with published sheets
+
+
+def build_hero_entry(gid):
+    h = HEROES279[gid]
+    bt_sheets, sim_bt, vid = {}, {}, 0
+    for sl in ("idle", "atk", "sup", "hyp"):
+        s_bt, sm, ok = pack_adapted_or_ref(f"{gid}_bt_{sl}", f"{gid}_bt", 0.95)
+        bt_sheets[sl] = s_bt; sim_bt[sl] = sm; vid += 1 if ok else 0
+    ref = refs_m[f"{gid}_bt"]
+    SIM_GOD_DATA_MAP[gid] = {"newBt": {"slots": sim_bt}, "newTi": {"slots": sim_bt}}
+    prev_arenas = {}
+    if gid in PREV_GODS:
+        pb, spb = {}, {}
+        for sl in ("idle", "atk", "sup", "hyp"):
+            pb[sl], spb[sl], _ = pack_adapted_or_ref(f"{gid}_bt_{sl}", f"{gid}_bt", 0.95, prev=True)
+        SIM_GOD_DATA_MAP[gid]["newBtPrev"] = {"slots": spb}; SIM_GOD_DATA_MAP[gid]["newTiPrev"] = {"slots": spb}
+        prev_arenas = {"new_bt_prev": {"clipMap": {}, "sheets": pb}, "new_ti_prev": {"clipMap": {}, "sheets": pb}}
+    kl = KLING["gods"].get(gid) or {}
+    def sk(sl, short, title, desc):
+        return {"shortName": short, "title": title, "descRu": desc, "fxBadge": "Kling: БТ (TI не делается)",
+                "animRu": kl.get("notes", {}).get(sl, ""), "todoRu": kl.get("todo", {}).get(sl, ""), "balRu": kl.get("balance", ""),
+                "fxUpgraded": True, "fxVerdictRu": "Новый герой (задача 279): на стенде общий эффект FX2 по типу умения; эффекты игры делает игра."}
+    return {
+        "id": gid, "group": "existing", "name": h["name"], "titleRu": h["title"], "element": h["el"], "elementRu": EL_RU[h["el"]],
+        "elementIcon": EL_ICON[h["el"]], "role": h["role"], "roleRu": h["roleRu"], "portrait": f"assets/ui/ports/{gid}.webp",
+        "hasVideoAnim": vid > 0, "videoSlotsReady": vid, "isNewGod": True, "isHero279": True,
+        "arenas": {
+            "live_bt": {"clipMap": {"atk": "idle", "sup": "idle", "hyp": "idle"}, "sheets": {"idle": {t: dict(ref[t], isConceptRef=True) for t in ("mob", "lite")}}},
+            "new_bt": {"clipMap": {}, "sheets": bt_sheets},
+            "new_ti": {"clipMap": {}, "sheets": bt_sheets},
+            **prev_arenas,
+        },
+        "hasPrev": bool(prev_arenas),
+        "skills": {
+            "idle": sk("idle", "Ожидание", f"{h['name']} — {h['title']} (новый герой, только стиль «Битвы титанов»)", "Средняя и правая арены показывают один и тот же лист БТ: Titan Idols не переносится."),
+            "atk": sk("atk", h["a"][0], f"Обычное умение — «{h['a'][0]}»", h["a"][1]),
+            "sup": sk("sup", h["s"][0], f"Суперумение — «{h['s'][0]}»", h["s"][1]),
+            "hyp": sk("hyp", h["h"][0], f"Ульта — «{h['h'][0]}»", h["h"][1]),
+        },
+        "balance": {"badge": "Новый герой", "badgeClass": "balanced", "paragraphsRu": ["Умения и баланс делает игра (задача 279); на стенде упрощённая копия для боя."]},
+    }
+
+
 PRIORITY_FIRST = ["kitsune", "athena", "artemis", "zeus", "demeter", "hel"]
 EL_ORDER = {"light": 0, "fire": 1, "water": 2, "earth": 3, "dark": 4}
 rem_ids = [gid for gid in all52["visibleIds"] if gid not in PRIORITY_FIRST]
@@ -595,11 +643,11 @@ ordered_existing = PRIORITY_FIRST + rem_ids
 
 NEW10_ORDER = ["perun", "ishtar", "tyr", "kagutsuchi", "sedna", "manannan", "gilgamesh", "skadi", "izanami", "baron"]
 
-gods_list = [build_existing_entry(gid) for gid in ordered_existing] + [build_new10_entry(gid) for gid in NEW10_ORDER]
+gods_list = [build_existing_entry(gid) for gid in ordered_existing] + [build_hero_entry(gid) for gid in HEROES279] + [build_new10_entry(gid) for gid in NEW10_ORDER]
 
 manifest = {
     "updatedAt": __import__("time").strftime("%Y-%m-%d"),
-    "existingCount": len(ordered_existing),
+    "existingCount": len(ordered_existing) + len(HEROES279),
     "new10Count": len(NEW10_ORDER),
     "ceilingMob": "180x220",
     "ceilingLite": "126x154",

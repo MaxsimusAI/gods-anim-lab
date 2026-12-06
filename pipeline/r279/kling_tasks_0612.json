@@ -1,0 +1,433 @@
+{
+ "model": "kling-video-v4_0",
+ "settings": "3 s, 720p, imageCount 1, first = tail = tight picture, 30 credits per clip",
+ "jobs": [
+  {
+   "clip": "cleopatra_bt_idle",
+   "id": "AYEB7Oala80un4k_T9aOaa7NlX92_o-V-taj-axxTsvRlfo3sPZNns8jaRuMBMJeUVq8NsaD",
+   "at": "2026-12-06 23:32",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_bt_atk",
+   "id": "AXAa24BKOFkGkNG5q67nH-WVoolJ-uONBXzspYkjyCk9w7loS-Wfj99ylLfOm7vMDssiJUOT",
+   "at": "2026-12-06 23:32",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_bt_sup",
+   "id": "Ac3g6c4bmjEVKQhgOknx-8-wAfV0tKdRex2AoA0DVrUZZ5qUvn6jgooOF8agUwVPtLaEPrSv",
+   "at": "2026-12-06 23:32",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_bt_hyp",
+   "id": "AdrLuZEsGbWxLZRdC0ux_lDfHujMlyAhq2GwVo_Y_wpHTKj2JdcxGpis3jvvKWemcRPmdfrx",
+   "at": "2026-12-06 23:32",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_bt_idle",
+   "id": "AeVowUTO73gvAwehh57YcpGs1zugcu4Jn7WCMfYzovZwIj2QjHSsaLzRS-Onhc_pGcPwgAmJ",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_bt_atk",
+   "id": "ASoEKME_UNzI5-RoNRYTjrfuCA3GPHK3zIoX1Vsn6-c31BhVjJEqEMYIlG-xvvUPRNNty9c4",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_bt_sup",
+   "id": "AVMt8ByD6hkol3qSGtyi3bHDfAU2MeV2JQGgkt51OB8cRwHFPzAt6_YXHCW1hTt12nn2NSv5",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_bt_hyp",
+   "id": "AXKxY4mpRzQRDfYaHuX14P48Mx_KEqYVNUEg5wy4uGdJ9GyywXtEqEcBXyvh6eKvoXaz4qLO",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_bt_idle",
+   "id": "AcqwY3xNPfY4oC2rb3IapquFj6thz1EAJCJ0lJduF7EBxNO35ZUoGZ4XzYB9hPo2NIDAkWMU",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_bt_atk",
+   "id": "AbSb8mUaGikcHcCQDZGTw2vGEQsxZGUEdBoRq_pBIO6YW_GDM5oe5A0J5zBoKRIGTG6dxV4C",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_bt_sup",
+   "id": "ATij3AtI0eJzh7giPrQpx94MRsv9Uh6fgcMfv-rozMDymBRuhlWMwNQ2EC336AAZR1JpKXwR",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_bt_hyp",
+   "id": "Ad1o_ZaJ-jVC3ol8qxl0eYQijcS0O1ajAGKY_9XDsEcCd2m1k5lk0pNFSvWLnLAto1QnszDB",
+   "at": "2026-12-06 23:35",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_bt_idle",
+   "id": "AYl7fbIsEJvzCbFzxs47xVoBSG-3t0Q-59unpgdRAyAdQsT-h10Dv7PeTNmyoCIYlXVJaxmA",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_bt_atk",
+   "id": "AUOy1BI9b3__pa15TeY3VOfOan2xW-Mch0CXDfyWKcs0GslMjgYM9mrsO1XxN3oUXE_qOYqX",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_bt_sup",
+   "id": "AWAB0hH46rEBi4cfeBhEVpfKccdbECqqbnksS29Y5L_AotYsefjP-B0ACuy_W1qjXLRw9ZEP",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_bt_hyp",
+   "id": "AfZt7gGU9_WKQRGOIoEDLonY0xVea6sXC8UaOH-nDUjGbI6Vmc7d4hF4dyja6k-pkJOIpyXz",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_bt_idle",
+   "id": "AcQF8ow8SqXITquWJhLkgFWL1zjkWZ9Ae23vCVBC_GgySd3lhNuo3j_wOIBVS5hET6lFJIz7",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_bt_atk",
+   "id": "AQuyd7SKc7r_5W8s6gdz1dAPR9vPKr9z5xVOCBUgXiJrVRRI0-cZBBSLqyIe85vXrFK-VYpt",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_bt_sup",
+   "id": "AU7qE7V9gPnmVcgPj43BqZXV8d5E9jOWbfJ75RZValU0QoM9XIIxauNEBykF-4wNiUlVXT_F",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_bt_hyp",
+   "id": "AR3J--g-WHDndcyEk62l7qmCA4TCRx_49kvJE2tJMTM72ZdMEbDaWtL86htCotVI7d8QDX2E",
+   "at": "2026-12-06 23:37",
+   "note": "take1"
+  },
+  {
+   "clip": "hippolyta_bt_idle",
+   "id": "ARJiPT3hehb46amG_IRKaC0YKsIceUKxIIhf9BzQ9RkQ1tLoBiCl9FFG8BUDdpIvDvLEBdDD",
+   "at": "2026-12-06 23:39",
+   "note": "take1"
+  },
+  {
+   "clip": "hippolyta_bt_atk",
+   "id": "AU6xjyKFFAs7MdSfMBmzmPWuP_OekwmJmqX8kcLl88xdmhfbewEjlp0iAjfxUrkyyHU5qpVJ",
+   "at": "2026-12-06 23:39",
+   "note": "take1",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "hippolyta_bt_sup",
+   "id": "AafsTIkjFzE36GeFVHrxyYYCWwDQyKQsOQQH0vNouT0B15XK7hHt7hPT_JpdijJENEGelW1x",
+   "at": "2026-12-06 23:39",
+   "note": "take1",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "hippolyta_bt_hyp",
+   "id": "AVGXE_DWQvP5uOCzx4dJj4szzPh4DNFAGetqJILkoPxKkSRI1KqyU1IK_jx3roCWlAVuYt6j",
+   "at": "2026-12-06 23:39",
+   "note": "take1",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "liquidator_bt_idle",
+   "id": "AW3PhSywYN5C_fVB_mTZYZg5NoFSGJSA3j-_nLYSquUExjAM5GOOvPy3osY5ku4xUa_SU52B",
+   "at": "2026-12-06 23:39",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_bt_atk",
+   "id": "AT0AYuYule3HfK37_xaIp6kTAgytoeeDX9E3FfgT8CS8Fu4B3v8bdH7ar1u0eLCRKj3UODzX",
+   "at": "2026-12-06 23:39",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_bt_sup",
+   "id": "ASTqLFyK0G-LL5cz75ol2vDlXi7ypQXA6uUmqHEoXIvX-MoSZMJVVjDWD_NM9GwzB5dp04_a",
+   "at": "2026-12-06 23:39",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_bt_hyp",
+   "id": "AXEHOgf0PwZ317h4Bo7q7MSb60Lf0Ci6JLe2UpQuZKqXjsOIhqNA64wrvZlsS0RWUipOiq_m",
+   "at": "2026-12-06 23:39",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_bt_idle",
+   "id": "AVfqLjqK-9S_4vQdKBo30D-rZpnvZowxAwsFLDdxZWd0RmZ7qHPf7q-Q6wC5TQQs-OKJbd-J",
+   "at": "2026-12-06 23:41",
+   "note": "take1",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "mulan_bt_atk",
+   "id": "AUGfWLok-bic4vidFGzOReSozLX1n1IQZ6kG6mij1qEW5pSL-TIXK5G54NuNB13KKXX2HoDE",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_bt_sup",
+   "id": "AahacncGCZoAVuJNdduVJfHwnxZ3KS7F3FTwoq0k3KPsITWPMBLkidpl35PQJirQrX0-DMsx",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_bt_hyp",
+   "id": "AeCjswcvFmEnX7Pc1C3b6DsJZ-C3xrc8GEJ8n_u3io-AnLiPc7M1feouhsdEF9VLsDV4UXWh",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_bt_idle",
+   "id": "AT-3nEnWIluPJBQ39_xsLpLAXAwYry268ajTm2yQjJYN-9-GbwBoKC8ryBn99LGhj7SVnfHU",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_bt_atk",
+   "id": "AXaVPLCKtxS4GDwjA5T71RgezZu9qBMzfnkBL3kRKCa2uJiJaWJybjhYeWw8Eu1oYXsjJyr0",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_bt_sup",
+   "id": "AWljtkBmvpRB4Y99cvtDxLJSin6oWH2gED5iOp2TgmgVWSmpeoer5GOysseZRwl2YrSlB0il",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_bt_hyp",
+   "id": "ARRNXFwEL-rTlwvI0hsjqT6PjiZJiNa_gzTBPF-KrcZ76JJgOukWwTZ-v-r1xDFNUPTJnw1P",
+   "at": "2026-12-06 23:41",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_bt_idle",
+   "id": "AfA-weIY2UkBtUdWDy9D6vrtFpsT85l6eVbrQaN8_9QZkacpFMw5FPi3RhCdULwq0OfTNwfx",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_bt_atk",
+   "id": "AShn-YaQuLbLIbIuX_nQ-YDmH5JQO9qJNcWT4_SQrpaFS6ZmpyI1onMukmc2O_e4nJl4aRww",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_bt_sup",
+   "id": "AbAeAKXFlWl9Gtf-B-FkBjKioNGqZMZZX2A58ws3x0n2hPaDGcB5vzJ0U3iPyVbcvDUS4A9P",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_bt_hyp",
+   "id": "AUnctaSd4R05tGNCJhA1LpzIpcCWF1e_cLsozs5Mc1P4tPE5pHDHEYPZRtGZY6t1P3hxUK05",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_bt_idle",
+   "id": "AZwxl6x4Ccp1LZt2PD3MR3DqZw9AG8JeefonfAogx-WU18SW_Mey1PAjBZN6SE85MEJL0drT",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_bt_atk",
+   "id": "AR6IwcJEDkBabXaMR9oYaivmy7RnuAXmE3eJIVX7QlIJjWbm9bUBSFqbH6OSfYzp1RHvNqoF",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_bt_sup",
+   "id": "AbBf8skC4k_0IKY1t6URfTZ4z5c0Jwe-cQRYrdl0p176EgC8eeHj2bKAikdisg8j9bEGeIPK",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_bt_hyp",
+   "id": "AdNrSYtTNPFf-Xfwa1w2KMs68Um10jSWwlMYojR4a2nXyThF4WbuQFrBEQ17to6cC7pV6vY9",
+   "at": "2026-12-06 23:42",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_bt_idle",
+   "id": "AfmU_PkN7gLLda41riQmbYoyot2WJCOvqWJ4YaaWy_JDiAWgli8JHEPla51iP-7VHOSO229k",
+   "at": "2026-12-06 23:43",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_bt_atk",
+   "id": "AVbwWsaC1LCziY1_2EfnTidEDn_884u4XQX4IqpgTebiEmE0IFa9Azxy3BU2MpLuCU1937PG",
+   "at": "2026-12-06 23:43",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_bt_sup",
+   "id": "AZgkjXUKki8dPv3GHwIY4VeP9ttTvtNEIEgTpDjP_hJEjiHpb0qZ7-im9rc4vP2UocizbYd2",
+   "at": "2026-12-06 23:43",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_bt_hyp",
+   "id": "AaOZSpGFK9UWOeOWJxmv4dTKTFKGkuJtO-Jmb8PYNq3ASHOIUl2-Swa3tqWfe3Gug8kIdogV",
+   "at": "2026-12-06 23:43",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_bt_atk",
+   "id": "Afmkq3CfnoCjonDN3hSL1YG5gIUf46bTy_u9UqLm1YbddDgmADQEzEIAniKa94eYkWXJgtNL",
+   "at": "2026-12-07 00:02",
+   "note": "retake1"
+  },
+  {
+   "clip": "joan_bt_sup",
+   "id": "AZACKrNH6X8yd71-9uUb7wNl2_OybCc3QqSgH5dpPLR7Q7cTsXItx4ciq1EDGmcus5es7TaD",
+   "at": "2026-12-07 00:02",
+   "note": "retake1"
+  },
+  {
+   "clip": "joan_bt_hyp",
+   "id": "AV721zEjjc7oboAO3x0zm9AWH4N1dS2bkyyZU2Ham8vis2gFMaKtOSi1wTYTOWvQO6xsDwUx",
+   "at": "2026-12-07 00:02",
+   "note": "retake1"
+  },
+  {
+   "clip": "redhood_bt_atk",
+   "id": "AQ6blONFw7ZCQAH9HxNCs4ftVw-qKPMhPRcgURlF5Ml7Jkzy-QFiRY57D4VEoK8rO4R26d3G",
+   "at": "2026-12-07 00:02",
+   "note": "retake1"
+  },
+  {
+   "clip": "redhood_bt_hyp",
+   "id": "AU8v65x3Lo7i_VqxPeqkh9boXbWj0CiCkXO4QOF-kFh4T4GSq0LQ7Jhk-UMZyB9Xq6SoVVlA",
+   "at": "2026-12-07 00:02",
+   "note": "retake1"
+  },
+  {
+   "clip": "liquidator_bt_atk",
+   "id": "AbMnZHpucVX0LS2uzLco_ik1pMYZQluIjQEhg32JLeADnbtgim4TQDrh6V15h_JPNQ2wTITh",
+   "at": "2026-12-07 00:03",
+   "note": "retake1"
+  },
+  {
+   "clip": "heartqueen_bt_sup",
+   "id": "Abou9M4EQCQ9_X_R23TftzNXm2pDw25jT4krJ1qAUPxhEi0Aa8rHuZCrYQC7TxcplX7TtZa7",
+   "at": "2026-12-07 00:03",
+   "note": "retake1"
+  },
+  {
+   "clip": "circe_bt_sup",
+   "id": "AdeZzZsHA9LZ1oOhiYK2HpNBur5Yflyabx5Rf5GYYZ39Ii8BF43xbkLpLLe5-SGHG3feirx4",
+   "at": "2026-12-07 00:03",
+   "note": "retake1"
+  },
+  {
+   "clip": "catthief_bt_atk",
+   "id": "AdzoixSkZbceIguTSLXy6mczq_cJcWgSoly8mLWPageby6GsTVO-DUYAqPiIp1HE7M5GUWJd",
+   "at": "2026-12-07 00:03",
+   "note": "retake1"
+  },
+  {
+   "clip": "catthief_bt_hyp",
+   "id": "AVpxiFhd7JqSi_fRzp5zNtmr3flLMomqvWp4PK7v-1rD-L8tv7tU_WOAdPVip66DqZcK0YG3",
+   "at": "2026-12-07 00:03",
+   "note": "retake1"
+  },
+  {
+   "clip": "beast_bt_hyp",
+   "id": "ASUsx0Wuq9yfDF8vZlQmdK1HF9IvaCE_hguKcHqdgvy7yqJvJwKeZ43IhZW_aeNdsFgS8cbL",
+   "at": "2026-12-07 00:04",
+   "note": "retake1"
+  },
+  {
+   "clip": "hippolyta_bt_atk",
+   "id": "AWNO4loHd5SBeZ0ayuCPbNicDJ5EKs64AZHp1qknQVhvW-YG5pu1_AM3qh3V1PdJdnIgvSrc",
+   "at": "2026-12-07 00:04",
+   "note": "take2 (reworded after refusal)",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "hippolyta_bt_sup",
+   "id": "ATJdp8h1QsDi8PhRgDldyspzB3rLMOgSXoM_nzsDtAt-7rSyEd-wm1o2vvZfBlKHlAW0VRXp",
+   "at": "2026-12-07 00:04",
+   "note": "take2 (reworded after refusal)"
+  },
+  {
+   "clip": "hippolyta_bt_hyp",
+   "id": "AXdYV0sxQjjocgZh_rXH4OJaavaRnD5M8PQ1aAC7NxSNlqq1PTAxuGMd_371GUE0lUKL6YOv",
+   "at": "2026-12-07 00:04",
+   "note": "take2 (reworded after refusal)",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "mulan_bt_idle",
+   "id": "AWS6lzOEYPDg8REVmLozAwEKrAumQxhUltj3FYQr-8dsVF3sfH7GYsok5LR80o2ykZQ9TuIJ",
+   "at": "2026-12-07 00:04",
+   "note": "take2 (reworded after refusal)"
+  },
+  {
+   "clip": "hippolyta_bt_atk",
+   "id": "AZsTIL8LUVYNDr3S9UUGvfceNK0VvjbgSVfAJXH47KlL7UXRKW14qb--BMENxXfvpnCD1n1O",
+   "at": "2026-12-07 00:15",
+   "note": "take3 (third wording after two refusals)",
+   "result": "FAIL: copyright restriction, credits refunded"
+  },
+  {
+   "clip": "hippolyta_bt_hyp",
+   "id": "AYwKjYs057537h16qACefBgF446Oz3EfloO5k9HU8MejX6aq_8Ys6RCNdLTHrieog4c_BgZO",
+   "at": "2026-12-07 00:15",
+   "note": "take3 (third wording after two refusals)"
+  },
+  {
+   "clip": "cleopatra_bt_atk",
+   "id": "AcOE16geuUKidNVnuNt7aXZcHnteVTtR5oPBST6RDY-fj-xwYRUgr0Op1CQ2yFZlR9Cq5AZu",
+   "at": "2026-12-07 00:17",
+   "note": "retake2 (new idea: cobra comes alive on the upright staff)"
+  },
+  {
+   "clip": "redhood_bt_atk",
+   "id": "AYLPfBfH8wnfh-rpzUU7GK7GIzzS2LkAp8GF30s-Kp4A9Uts7C-ijFlP_7r4RJ-ntRGl8ost",
+   "at": "2026-12-07 00:17",
+   "note": "retake2 (chop instead of throwing motion)"
+  },
+  {
+   "clip": "heartqueen_bt_atk",
+   "id": "Ab2iEpxdzvNXA4Ci8dVeQl8zU05es2zYbYThkeUu4gGF00DSiJHEmd6nt4pdSs7HUU_pBpAH",
+   "at": "2026-12-07 00:17",
+   "note": "retake1"
+  },
+  {
+   "clip": "catthief_bt_hyp",
+   "id": "AZmyQWHNMLcCt-ZvCQWToW0tHtAzombjuYZxg-GS-eaVMmIir9u3F0oS6sapXyReWDat-MX7",
+   "at": "2026-12-07 00:17",
+   "note": "retake2 (light on the claws)"
+  },
+  {
+   "clip": "hippolyta_bt_atk",
+   "id": "AWMMToHZdMtBlhUErKP04TAIe0ffrh9cze7X4hyzGIgN_mjWi7yUqiFPpEtFQHIhBerRy7xG",
+   "at": "2026-12-07 00:22",
+   "note": "take4 (new move: horizontal sweep, after three refusals)"
+  }
+ ]
+}

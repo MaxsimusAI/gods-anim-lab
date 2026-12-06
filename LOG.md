@@ -499,3 +499,31 @@ First two: Order (Порядок) and Plague (Чума), as proposed in chat at 
   (game sheets via livecut.py); notes now say the side cuts (Pogibel dome, Ocean naginata, Fear arc), the sword in Umbra's
   oval, the legs-only start of Fear's entrance; hgdata.py calls add5.py so the five do not drop off. Not fixed (older, not of
   this change): the effect pictures of Order, Plague, Fate, Life are requested without the ?v= stamp.
+
+## 06-07.12.2026 — task 279 of the game: twelve genre heroes (Битва титанов style only)
+
+Maxim's decisions of 06.12.2026 (relayed by the game's coordinating agent; they override parts of the skill for this task):
+- «Сделай всех этих героев … через клинг анимации и на тестовый сервер. А на тестовом сервере я их уже посмотрю».
+  Asked «Снимаю всех подряд, не дожидаясь вашей проверки каждого героя?» he answered «Да, всех подряд»: all twelve are shot
+  without waiting for his look per hero (skill section 1, point 4 does not apply here), and the idea lines need no answer
+  first. He judges the heroes on the TEST server of the game, not on this stand.
+- Битва титанов style only; no Titan Idols clips (TI is not ported). On the stand the right (TI) arena repeats the BT sheet.
+- Budget: at most 3 000 Kling credits for the task, 4 clips per hero planned, retakes only for a named defect, at most 12 clips
+  per hero; every job id and the credits are logged (`pipeline/r279/kling_tasks_0612.json`).
+- The heroes: Cleopatra, Joan, Seeker, Cyborg, Red Riding Hood, Hippolyta, Liquidator, Mulan, Queen of Hearts, Circe,
+  Cat Thief, Beast (design: the game's `work/tasks/279-genre-heroes-ingame/design.md`). Art bans repeated by the game:
+  no birds, feathers, insects, spiders; no flames or aura around the body.
+
+Done by the executor (no remark of Maxim yet):
+- Tight input pictures from the master art of the game tasks 277/278 (Cyborg: the baked floor shadow removed by isnet first).
+- 48 prompts (skill section 7 grammar, `pipeline/r279/gen_prompts.py`), all pass `lint_prompt.py`; retakes changed one thing
+  for a named defect (`retakes1-4_prompts.json`, reasons in `gen_retakes1.py` and `retakes3_why.json`).
+- Kling refused several takes «due to copyright restrictions» on the result (refunded): Hippolyta strike/super/ult (the art
+  resembles a known comic heroine) and Mulan's idle; reworded neutrally. Hippolyta's strike was refused three times.
+- Art vs skill text: Red Riding Hood carries a hatchet (Maxim rejected the crossbow in task 278) — her «Болт» is a hatchet
+  chop with a green flare, the game draws the bolt; Cat Thief has no whip (removed in task 278) — her «Хлыст» is a claw slash.
+- Cutting on Windows: `C:/twkl/kl/tools/cut279.py` (= sharp_batch4 + sharp_cut in one process: no fork on Windows), file cap
+  = 100 % of the median live sheet of the slot (the heroes have no live sheet of their own).
+- Stand: the heroes are registered as gods of the group "existing" with `isNewGod` (left arena = the game's static figure),
+  stand-only skill copies in `assets/sim-core.js` and generic FX2 signatures in `assets/fx2-stand.js`
+  (`pipeline/r279/stand_patch.py`); manifest builder extended (`heroes_279.json`).

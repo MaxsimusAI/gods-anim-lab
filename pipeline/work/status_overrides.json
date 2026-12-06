@@ -413,5 +413,9 @@
 "lubu_ti_idle": "new",
 "lubu_ti_atk": "new",
 "lubu_ti_sup": "new",
-"lubu_ti_hyp": "new"
+"lubu_ti_hyp": "new",
+"cleopatra_bt_idle": "new",
+"cleopatra_bt_sup": "new",
+"cleopatra_bt_hyp": "new",
+"cleopatra_bt_atk": "new"
 }

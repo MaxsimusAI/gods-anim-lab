@@ -5297,7 +5297,7 @@
    "ramMb": 1.59
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u043d\u043e\u0432\u044b\u0439 \u0434\u0443\u0431\u043b\u044c 14.11: \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0439 \u043d\u0430\u0442\u044f\u0433, \u043d\u043e \u043e\u0433\u043e\u043d\u044c \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0432 \u0440\u0443\u043a\u0435 \u0438 \u0443 \u043a\u0440\u0430\u044f)"
+  "take": "v2 chosen by Maxim 14.11 (новый дубль 14.11: настоящий натяг, но огонь остаётся в руке и у края)"
  },
  "apollo_ti_idle": {
   "id": "apollo_ti_idle",
@@ -5747,7 +5747,7 @@
    "ramMb": 1.4
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u0440\u0435\u0442\u0435\u0439\u043a: \u043b\u0443\u043d\u0430, \u0441\u0432\u0435\u0442 \u0441\u0442\u0440\u0435\u043b\u044b \u0443 \u043a\u0440\u0430\u044f)"
+  "take": "v2 chosen by Maxim 14.11 (ретейк: луна, свет стрелы у края)"
  },
  "artemis_bt_idle": {
   "id": "artemis_bt_idle",
@@ -6071,7 +6071,7 @@
    "ramMb": 1.42
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u043b\u0443\u043d\u0430, \u0441\u0442\u0440\u0435\u043b\u0430 \u043b\u0435\u0442\u0438\u0442 \u0432 \u043a\u0440\u0430\u0439)"
+  "take": "v2 chosen by Maxim 14.11 (луна, стрела летит в край)"
  },
  "artemis_ti_idle": {
   "id": "artemis_ti_idle",
@@ -6217,7 +6217,7 @@
    "ramMb": 1.39
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u043d\u0435\u0441\u043a\u043e\u043b\u044c\u043a\u043e \u043f\u043e\u043b\u0443\u043f\u0440\u043e\u0437\u0440\u0430\u0447\u043d\u044b\u0445 \u043b\u0443\u043a\u043e\u0432)"
+  "take": "v2 chosen by Maxim 14.11 (несколько полупрозрачных луков)"
  },
  "athena_bt_atk": {
   "id": "athena_bt_atk",
@@ -6291,7 +6291,7 @@
    "ramMb": 1.41
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u0440\u0435\u0442\u0435\u0439\u043a: \u043a\u043e\u043f\u044c\u0451 \u0443\u0445\u043e\u0434\u0438\u0442 \u0437\u0430 \u043f\u0440\u0430\u0432\u044b\u0439 \u043a\u0440\u0430\u0439)"
+  "take": "v2 chosen by Maxim 14.11 (ретейк: копьё уходит за правый край)"
  },
  "athena_bt_hyp": {
   "id": "athena_bt_hyp",
@@ -6585,7 +6585,7 @@
    "ramMb": 1.35
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u0437\u043e\u043b\u043e\u0442\u044b\u0435 \u043f\u043e\u043b\u043e\u0441\u044b \u0447\u0435\u0440\u0435\u0437 \u043a\u0430\u0434\u0440)"
+  "take": "v2 chosen by Maxim 14.11 (золотые полосы через кадр)"
  },
  "athena_ti_hyp": {
   "id": "athena_ti_hyp",
@@ -9501,7 +9501,7 @@
    "ramMb": 1.56
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u0441\u0442\u0435\u043d\u0430 \u043a\u043e\u043b\u043e\u0441\u044c\u0435\u0432 \u0434\u043e \u0433\u0440\u0443\u0434\u0438)"
+  "take": "v2 chosen by Maxim 14.11 (стена колосьев до груди)"
  },
  "demeter_bt_idle": {
   "id": "demeter_bt_idle",
@@ -10153,7 +10153,7 @@
    "ramMb": 1.36
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u043f\u043e\u043b\u0435 \u043a\u043e\u043b\u043e\u0441\u044c\u0435\u0432, \u0438\u0441\u043a\u0440\u044b)"
+  "take": "v2 chosen by Maxim 14.11 (поле колосьев, искры)"
  },
  "demeter_ti_idle": {
   "id": "demeter_ti_idle",
@@ -23188,7 +23188,7 @@
    "ramMb": 1.75
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u0445\u0432\u043e\u0441\u0442\u044b \u0448\u0438\u0440\u0435 \u043a\u0430\u0434\u0440\u0430)"
+  "take": "v2 chosen by Maxim 14.11 (хвосты шире кадра)"
  },
  "koschei_bt_atk": {
   "id": "koschei_bt_atk",
@@ -44338,7 +44338,7 @@
    "ramMb": 1.78
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)",
-  "take": "v2 chosen by Maxim 14.11 (\u0441\u0442\u043e\u043b\u0431 \u043c\u043e\u043b\u043d\u0438\u0438 \u0443\u0445\u043e\u0434\u0438\u0442 \u0432\u0432\u0435\u0440\u0445)"
+  "take": "v2 chosen by Maxim 14.11 (столб молнии уходит вверх)"
  },
  "zeus_ti_idle": {
   "id": "zeus_ti_idle",
@@ -46113,5 +46113,364 @@
    "ramMb": 1.32
   },
   "prep": "sharp cut 13.11 (full frames, denoise, tone to art for BT, unsharp, tuned WebP, cap 120 %)"
+ },
+ "cleopatra_bt_idle": {
+  "id": "cleopatra_bt_idle",
+  "srcRes": "752x1212",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.5,
+   0.413
+  ],
+  "maxDiff": 27.27,
+  "fig": {
+   "top": 0.059,
+   "foot": 0.991,
+   "ax": 0.5
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 90,
+  "bodyPx": 198,
+  "bodyPxF": 197.58,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 97,
+   "ramPct": 45
+  },
+  "mob": {
+   "file": "cleopatra-bt-idle-mob.webp",
+   "w": 108,
+   "h": 212,
+   "kb": 347.1,
+   "ramMb": 2.18
+  },
+  "lite": {
+   "file": "cleopatra-bt-idle-lite.webp",
+   "w": 76,
+   "h": 148,
+   "kb": 195.7,
+   "ramMb": 1.07
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1019 px 343915 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.075, 1.04]"
+  ]
+ },
+ "cleopatra_bt_sup": {
+  "id": "cleopatra_bt_sup",
+  "srcRes": "752x1212",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 12,
+  "rel": 0.5,
+  "wpt": [
+   -0.19,
+   -0.969
+  ],
+  "wf": [
+   0.24,
+   0.12
+  ],
+  "maxDiff": 63.78,
+  "fig": {
+   "top": 0.0925,
+   "foot": 0.9913,
+   "ax": 0.5007
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "T",
+  "ho": {
+   "top": [
+    [
+     13,
+     0.236,
+     0.51
+    ]
+   ],
+   "bottom": [
+    [
+     11,
+     0.247,
+     0.89
+    ],
+    [
+     12,
+     0.38,
+     1.0
+    ],
+    [
+     13,
+     0.447,
+     0.84
+    ],
+    [
+     14,
+     0.234,
+     0.32
+    ],
+    [
+     15,
+     0.234,
+     0.13
+    ],
+    [
+     16,
+     0.232,
+     0.11
+    ],
+    [
+     17,
+     0.229,
+     0.1
+    ],
+    [
+     18,
+     0.233,
+     0.09
+    ],
+    [
+     19,
+     0.234,
+     0.06
+    ]
+   ],
+   "left": [
+    [
+     12,
+     0.222,
+     0.22
+    ],
+    [
+     13,
+     0.108,
+     0.08
+    ]
+   ],
+   "right": [
+    [
+     12,
+     0.735,
+     0.07
+    ]
+   ],
+   "col": "#ffcf88"
+  },
+  "q": 72,
+  "bodyPx": 198,
+  "bodyPxF": 197.74,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 100,
+   "ramPct": 88
+  },
+  "mob": {
+   "file": "cleopatra-bt-sup-mob.webp",
+   "w": 144,
+   "h": 220,
+   "kb": 230.9,
+   "ramMb": 3.02
+  },
+  "lite": {
+   "file": "cleopatra-bt-sup-lite.webp",
+   "w": 101,
+   "h": 154,
+   "kb": 126.6,
+   "ramMb": 1.48
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1029 px 344150 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.069, 1.037]"
+  ],
+  "byEye": true
+ },
+ "cleopatra_bt_hyp": {
+  "id": "cleopatra_bt_hyp",
+  "srcRes": "752x1212",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 12,
+  "rel": 0.5,
+  "wpt": [
+   0.014,
+   -0.78
+  ],
+  "wf": [
+   0.52,
+   0.29
+  ],
+  "maxDiff": 58.64,
+  "fig": {
+   "top": 0.0925,
+   "foot": 0.9913,
+   "ax": 0.5007
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "TB",
+  "ho": {
+   "bottom": [
+    [
+     19,
+     0.222,
+     0.23
+    ],
+    [
+     20,
+     0.224,
+     0.45
+    ],
+    [
+     21,
+     0.235,
+     0.36
+    ]
+   ],
+   "right": [
+    [
+     12,
+     0.654,
+     0.09
+    ],
+    [
+     13,
+     0.703,
+     0.12
+    ],
+    [
+     14,
+     0.724,
+     0.09
+    ]
+   ],
+   "col": "#ffc368"
+  },
+  "q": 62,
+  "bodyPx": 198,
+  "bodyPxF": 197.74,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 96,
+   "ramPct": 71
+  },
+  "mob": {
+   "file": "cleopatra-bt-hyp-mob.webp",
+   "w": 144,
+   "h": 220,
+   "kb": 212.6,
+   "ramMb": 3.02
+  },
+  "lite": {
+   "file": "cleopatra-bt-hyp-lite.webp",
+   "w": 101,
+   "h": 154,
+   "kb": 117.8,
+   "ramMb": 1.48
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1057 px 344156 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.067, 1.037]"
+  ],
+  "byEye": true
+ },
+ "cleopatra_bt_atk": {
+  "id": "cleopatra_bt_atk",
+  "srcRes": "752x1212",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 12,
+  "rel": 0.5,
+  "wpt": [
+   0.214,
+   -0.702
+  ],
+  "wf": [
+   0.8,
+   0.36
+  ],
+  "maxDiff": 54.03,
+  "fig": {
+   "top": 0.0925,
+   "foot": 0.9913,
+   "ax": 0.504
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "TB",
+  "ho": {
+   "right": [
+    [
+     12,
+     0.401,
+     0.37
+    ],
+    [
+     13,
+     0.41,
+     0.58
+    ],
+    [
+     14,
+     0.46,
+     0.1
+    ]
+   ],
+   "col": "#69ff63"
+  },
+  "q": 69,
+  "bodyPx": 198,
+  "bodyPxF": 197.74,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 99,
+   "ramPct": 76
+  },
+  "mob": {
+   "file": "cleopatra-bt-atk-mob.webp",
+   "w": 143,
+   "h": 220,
+   "kb": 220.7,
+   "ramMb": 3.0
+  },
+  "lite": {
+   "file": "cleopatra-bt-atk-lite.webp",
+   "w": 100,
+   "h": 154,
+   "kb": 121.1,
+   "ramMb": 1.47
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1023 px 344361 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.067, 1.036]"
+  ],
+  "byEye": true
  }
 }

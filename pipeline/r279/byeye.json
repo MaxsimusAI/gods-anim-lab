@@ -1,0 +1,6 @@
+{
+ "_comment": "Release frame f (sheet frame 0-24) and effect origin wf (fraction of the sheet frame) read by eye on the cut sheets (frameview.py), task 279.",
+ "cleopatra_bt_atk": {"f": 12, "wf": [0.8, 0.36]},
+ "cleopatra_bt_sup": {"f": 12, "wf": [0.24, 0.12]},
+ "cleopatra_bt_hyp": {"f": 12, "wf": [0.52, 0.29]}
+}

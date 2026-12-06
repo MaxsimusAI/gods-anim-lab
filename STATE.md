@@ -5,6 +5,19 @@ Statuses (skill, section 4): `new | shot | published | protected | re-cut needed
 Clip and game effect are tracked separately. "12.11 take" = the sheet under `assets/sheets/v20/` («вчера» on the stand).
 
 
+## Task 279 of the game (06-07.12.2026): twelve genre heroes, Битва титанов style only
+
+- Maxim (06.12, relayed by the game's coordinator): shoot all twelve without waiting for his look per hero («Да, всех подряд»);
+  he judges on the game's TEST server, not on this stand; BT only (Titan Idols is not ported); at most 3 000 Kling credits.
+  07.12: «если уже часть роликов готовы … героев же уже можно делать и вставлять» - heroes are finished and handed to the
+  game one at a time (stand + timing + push, then the coordinator imports).
+- Heroes: cleopatra, joan, seeker, cyborg, redhood, hippolyta, liquidator, mulan, heartqueen, circe, catthief, beast (group
+  "existing" with isNewGod; stand-only skill copies, generic FX2). Cards `cards/heroes/`, prompts and job ids `pipeline/r279/`,
+  notes for Maxim `pipeline/r279/notes279.json`, release frames read by eye `pipeline/r279/byeye.json`, stand timing for the
+  game's importer `pipeline/r279/stand-timing-279.json` (merged per published hero).
+- Status: all hero clips "new" (wait for his look on TEST). Published per hero - see the commits "279:".
+- Source videos: in the Kling history (ids in `pipeline/r279/kling_tasks_0612.json`); working copies only on the executor's machine.
+
 ## Higher goddesses (page higher.html), 27.11
 
 - PROTECTED (Maxim 27.11 01:29): Order, Plague, Fate, Life — v5 idle, entrance, skill and their game effects; Order's entrance
