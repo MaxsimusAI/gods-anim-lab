@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=145",
+ "stand": "http://localhost:8766/app.js?v=146",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -390,7 +390,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "circe-bt-atk-mob.webp?k=134",
+     "src": "circe-bt-atk-mob.webp?k=146",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -412,7 +412,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "circe-bt-atk-mob.webp?k=134",
+     "src": "circe-bt-atk-mob.webp?k=146",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -452,7 +452,7 @@
      "dur": 1.5,
      "rel": 0.542,
      "impact": 13,
-     "src": "circe-bt-sup-mob.webp?k=134",
+     "src": "circe-bt-sup-mob.webp?k=146",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -474,7 +474,7 @@
      "dur": 1.5,
      "rel": 0.542,
      "impact": 13,
-     "src": "circe-bt-sup-mob.webp?k=134",
+     "src": "circe-bt-sup-mob.webp?k=146",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -514,7 +514,7 @@
      "dur": 1.5,
      "rel": 0.583,
      "impact": 14,
-     "src": "circe-bt-hyp-mob.webp?k=134",
+     "src": "circe-bt-hyp-mob.webp?k=146",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -536,7 +536,7 @@
      "dur": 1.5,
      "rel": 0.583,
      "impact": 14,
-     "src": "circe-bt-hyp-mob.webp?k=134",
+     "src": "circe-bt-hyp-mob.webp?k=146",
      "ns": true,
      "prev": false,
      "sheetT": {
