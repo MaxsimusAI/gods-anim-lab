@@ -506,6 +506,13 @@
    "id": "AVqbNj0tePunGCPHERzCvIl7KWvgEs1k0HKHYRKUX-uOyPE3HSABqhgIwNnuj7tFIVa1PIoc",
    "at": "2026-12-07 01:00",
    "note": "retake1 (idle frozen/legs dead by sheet_motion)"
+  },
+  {
+   "clip": "liquidator_bt_hyp",
+   "id": "AaKBtNbINqN9SGTWXVxLX-I3dW93qiViuoAaYwIUQ_5ClVg0TmEdwlf6TP3l3V1CX9yYTUg0",
+   "at": "2026-12-07 01:10",
+   "note": "retake1 (lens-flare streak at the eye)",
+   "result": "rejected: eye streak still there and the gun flashes; the published take 1 stays"
   }
  ]
 }

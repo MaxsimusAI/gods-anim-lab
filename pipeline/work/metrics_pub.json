@@ -46486,46 +46486,46 @@
    -0.62
   ],
   "wf": [
-   0.497,
-   0.413
+   0.51,
+   0.415
   ],
-  "maxDiff": 15.31,
+  "maxDiff": 43.26,
   "fig": {
-   "top": 0.0582,
+   "top": 0.0616,
    "foot": 0.9909,
-   "ax": 0.4966
+   "ax": 0.5101
   },
   "defects": [],
   "crop": null,
   "ho": null,
-  "q": 89,
+  "q": 86,
   "bodyPx": 198,
-  "bodyPxF": 197.73,
+  "bodyPxF": 197.94,
   "v": 21,
   "live": {
    "key": "idle",
    "kb": 356.4,
    "ramMb": 4.895,
-   "kbPct": 100,
-   "ramPct": 47
+   "kbPct": 98,
+   "ramPct": 48
   },
   "mob": {
    "file": "joan-bt-idle-mob.webp",
-   "w": 113,
-   "h": 212,
-   "kb": 356.4,
-   "ramMb": 2.28
+   "w": 116,
+   "h": 213,
+   "kb": 350.7,
+   "ramMb": 2.36
   },
   "lite": {
    "file": "joan-bt-idle-lite.webp",
-   "w": 79,
-   "h": 148,
-   "kb": 193.6,
-   "ramMb": 1.12
+   "w": 81,
+   "h": 149,
+   "kb": 191.3,
+   "ramMb": 1.15
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 1231 px 248901 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.042, 1.054]"
+   "tone aligned: inliers 1269 px 248652 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.042, 1.053]"
   ]
  },
  "joan_bt_atk": {
@@ -46738,19 +46738,19 @@
    -0.62
   ],
   "wf": [
-   0.487,
+   0.471,
    0.413
   ],
-  "maxDiff": 19.97,
+  "maxDiff": 34.44,
   "fig": {
    "top": 0.0585,
    "foot": 0.9905,
-   "ax": 0.4872
+   "ax": 0.4709
   },
   "defects": [],
   "crop": null,
   "ho": null,
-  "q": 91,
+  "q": 90,
   "bodyPx": 198,
   "bodyPxF": 197.58,
   "v": 21,
@@ -46759,25 +46759,25 @@
    "kb": 356.4,
    "ramMb": 4.895,
    "kbPct": 99,
-   "ramPct": 48
+   "ramPct": 44
   },
   "mob": {
    "file": "circe-bt-idle-mob.webp",
-   "w": 115,
+   "w": 107,
    "h": 212,
-   "kb": 353.6,
-   "ramMb": 2.33
+   "kb": 351.4,
+   "ramMb": 2.16
   },
   "lite": {
    "file": "circe-bt-idle-lite.webp",
-   "w": 80,
+   "w": 75,
    "h": 148,
-   "kb": 191.9,
-   "ramMb": 1.13
+   "kb": 194.0,
+   "ramMb": 1.06
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 1184 px 327019 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.073, 1.045]"
+   "tone aligned: inliers 1167 px 327075 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.072, 1.044]"
   ]
  },
  "circe_bt_atk": {
@@ -47076,46 +47076,46 @@
    -0.62
   ],
   "wf": [
-   0.517,
+   0.53,
    0.413
   ],
-  "maxDiff": 15.18,
+  "maxDiff": 20.61,
   "fig": {
-   "top": 0.0592,
+   "top": 0.0585,
    "foot": 0.9906,
-   "ax": 0.5174
+   "ax": 0.5305
   },
   "defects": [],
   "crop": null,
   "ho": null,
   "q": 91,
   "bodyPx": 198,
-  "bodyPxF": 198.39,
+  "bodyPxF": 197.61,
   "v": 21,
   "live": {
    "key": "idle",
    "kb": 356.4,
    "ramMb": 4.895,
    "kbPct": 78,
-   "ramPct": 38
+   "ramPct": 40
   },
   "mob": {
    "file": "catthief-bt-idle-mob.webp",
-   "w": 91,
-   "h": 213,
-   "kb": 278.4,
-   "ramMb": 1.85
+   "w": 96,
+   "h": 212,
+   "kb": 279.1,
+   "ramMb": 1.94
   },
   "lite": {
    "file": "catthief-bt-idle-lite.webp",
-   "w": 64,
-   "h": 149,
-   "kb": 162.6,
-   "ramMb": 0.91
+   "w": 67,
+   "h": 148,
+   "kb": 165.7,
+   "ramMb": 0.95
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 1050 px 259745 corr 0.998 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.074, 1.028]"
+   "tone aligned: inliers 1034 px 258782 corr 0.998 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.078, 1.025]"
   ]
  },
  "catthief_bt_atk": {
@@ -47698,46 +47698,46 @@
    -0.62
   ],
   "wf": [
-   0.519,
-   0.413
+   0.56,
+   0.414
   ],
-  "maxDiff": 18.07,
+  "maxDiff": 27.44,
   "fig": {
-   "top": 0.0596,
-   "foot": 0.9893,
-   "ax": 0.5186
+   "top": 0.0613,
+   "foot": 0.9902,
+   "ax": 0.5605
   },
   "defects": [],
   "crop": null,
   "ho": null,
   "q": 91,
   "bodyPx": 198,
-  "bodyPxF": 198.03,
+  "bodyPxF": 197.86,
   "v": 21,
   "live": {
    "key": "idle",
    "kb": 356.4,
    "ramMb": 4.895,
    "kbPct": 88,
-   "ramPct": 47
+   "ramPct": 53
   },
   "mob": {
    "file": "redhood-bt-idle-mob.webp",
-   "w": 112,
+   "w": 127,
    "h": 213,
-   "kb": 314.7,
-   "ramMb": 2.28
+   "kb": 312.4,
+   "ramMb": 2.58
   },
   "lite": {
    "file": "redhood-bt-idle-lite.webp",
-   "w": 78,
+   "w": 89,
    "h": 149,
-   "kb": 185.5,
-   "ramMb": 1.11
+   "kb": 186.3,
+   "ramMb": 1.26
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 1386 px 277666 corr 0.997 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.03, 1.046]"
+   "tone aligned: inliers 1380 px 277813 corr 0.997 curve 40/80/124/170/210 -> [40, 81, 127, 173, 214] sat [1.031, 1.047]"
   ]
  },
  "redhood_bt_atk": {
@@ -48327,46 +48327,46 @@
    -0.62
   ],
   "wf": [
-   0.497,
-   0.415
+   0.491,
+   0.419
   ],
-  "maxDiff": 22.11,
+  "maxDiff": 39.27,
   "fig": {
-   "top": 0.062,
-   "foot": 0.9906,
-   "ax": 0.4968
+   "top": 0.0681,
+   "foot": 0.9907,
+   "ax": 0.4912
   },
   "defects": [],
   "crop": null,
   "ho": null,
   "q": 91,
   "bodyPx": 198,
-  "bodyPxF": 197.79,
+  "bodyPxF": 198.36,
   "v": 21,
   "live": {
    "key": "idle",
    "kb": 356.4,
    "ramMb": 4.895,
-   "kbPct": 92,
-   "ramPct": 51
+   "kbPct": 93,
+   "ramPct": 52
   },
   "mob": {
    "file": "beast-bt-idle-mob.webp",
-   "w": 123,
-   "h": 213,
-   "kb": 329.6,
-   "ramMb": 2.5
+   "w": 125,
+   "h": 215,
+   "kb": 330.6,
+   "ramMb": 2.56
   },
   "lite": {
    "file": "beast-bt-idle-lite.webp",
-   "w": 86,
-   "h": 149,
-   "kb": 194.6,
-   "ramMb": 1.22
+   "w": 88,
+   "h": 150,
+   "kb": 194.5,
+   "ramMb": 1.26
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 746 px 217896 corr 0.996 curve 40/80/124/170/210 -> [40, 81, 127, 174, 214] sat [1.025, 1.025]"
+   "tone aligned: inliers 744 px 217797 corr 0.996 curve 40/80/124/170/210 -> [40, 81, 127, 174, 214] sat [1.03, 1.021]"
   ]
  },
  "beast_bt_atk": {
@@ -49251,13 +49251,13 @@
   ],
   "wf": [
    0.514,
-   0.41
+   0.42
   ],
-  "maxDiff": 23.85,
+  "maxDiff": 24.85,
   "fig": {
-   "top": 0.0597,
-   "foot": 0.9805,
-   "ax": 0.5137
+   "top": 0.0702,
+   "foot": 0.991,
+   "ax": 0.5138
   },
   "defects": [],
   "crop": null,
@@ -49270,26 +49270,26 @@
    "key": "idle",
    "kb": 356.4,
    "ramMb": 4.895,
-   "kbPct": 60,
+   "kbPct": 61,
    "ramPct": 37
   },
   "mob": {
    "file": "cyborg-bt-idle-mob.webp",
    "w": 88,
    "h": 215,
-   "kb": 215.5,
+   "kb": 216.1,
    "ramMb": 1.8
   },
   "lite": {
    "file": "cyborg-bt-idle-lite.webp",
    "w": 62,
    "h": 150,
-   "kb": 130.1,
+   "kb": 130.5,
    "ramMb": 0.89
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 475 px 267953 corr 0.998 curve 40/80/124/170/210 -> [39, 80, 126, 174, 213] sat [1.0, 1.0]"
+   "tone aligned: inliers 473 px 267918 corr 0.998 curve 40/80/124/170/210 -> [39, 80, 126, 173, 213] sat [1.0, 1.0]"
   ]
  },
  "cyborg_bt_atk": {
