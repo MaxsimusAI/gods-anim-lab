@@ -30,8 +30,8 @@ Clip and game effect are tracked separately. "12.11 take" = the sheet under `ass
 - circe: idle 107x212 99%/44%; atk 131x220 99%/69%; sup 120x213 100%/71%; hyp 133x212 98%/63%
 - catthief: idle 96x212 78%/40%; atk 114x220 99%/60%; sup 114x213 100%/67%; hyp 114x214 99%/54%
 - beast: idle 125x215 93%/52%; atk 162x220 98%/86%; sup 163x220 98%/99%; hyp 162x220 100%/79%
-- Kling: 84 jobs, 77 charged = 2 310 credits of the 3 000 budget (7 copyright refusals refunded: Hippolyta x5, Mulan idle x1,
-  Hippolyta super x1 counted among the five). Rejected/kept-old: Liquidator ult retake (eye streak + gun flash), Cleopatra idle
+- Kling: 84 jobs, 77 charged = 2 310 credits of the 3 000 budget (7 copyright refusals refunded: Hippolyta x6 - strike x3,
+  super x1, ult x2 - and Mulan idle x1). Rejected/kept-old: Liquidator ult retake (eye streak + gun flash), Cleopatra idle
   retake (same as take 1).
 - Open, executor's own findings (no remark of Maxim yet): single-frame white muzzle flashes on Seeker atk, Cyborg atk/hyp,
   Liquidator atk; Liquidator ult has a horizontal red streak at the eye; Cat Thief ult long violet streaks across the frame;
