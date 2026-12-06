@@ -49099,50 +49099,82 @@
   "frames": 25,
   "cols": 5,
   "rows": 5,
-  "impact": 12,
-  "rel": 0.5,
+  "impact": 8,
+  "rel": 0.333,
   "wpt": [
-   0.004,
-   -0.531
+   0.031,
+   -0.83
   ],
   "wf": [
-   0.52,
-   0.5
+   0.62,
+   0.22
   ],
-  "maxDiff": 67.27,
+  "maxDiff": 35.81,
   "fig": {
-   "top": 0.0661,
-   "foot": 0.9904,
-   "ax": 0.5134
+   "top": 0.0627,
+   "foot": 0.9895,
+   "ax": 0.5687
   },
-  "defects": [],
+  "defects": [
+   "raw_edge_clip"
+  ],
   "crop": null,
   "ho": {
-   "right": [
+   "top": [
+    [
+     9,
+     0.64,
+     0.57
+    ],
+    [
+     10,
+     0.641,
+     0.58
+    ],
+    [
+     11,
+     0.642,
+     0.56
+    ],
+    [
+     12,
+     0.642,
+     0.56
+    ],
     [
      13,
-     0.531,
-     0.61
+     0.642,
+     0.54
+    ],
+    [
+     14,
+     0.643,
+     0.47
+    ],
+    [
+     15,
+     0.642,
+     0.34
     ]
    ],
-   "col": "#ffb797"
+   "col": "#ffba8d"
   },
   "q": 82,
   "bodyPx": 198,
-  "bodyPxF": 197.8,
+  "bodyPxF": 198.34,
   "v": 21,
   "live": {
    "key": "sup",
    "kb": 231.0,
    "ramMb": 3.44,
-   "kbPct": 99,
+   "kbPct": 98,
    "ramPct": 71
   },
   "mob": {
    "file": "seeker-bt-sup-mob.webp",
    "w": 119,
    "h": 214,
-   "kb": 229.4,
+   "kb": 227.0,
    "ramMb": 2.43
   },
   "lite": {
@@ -49154,7 +49186,7 @@
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 873 px 216106 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 126, 173, 212] sat [1.013, 1.01]"
+   "tone aligned: inliers 886 px 216090 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.016, 1.013]"
   ],
   "byEye": true
  },
@@ -49164,76 +49196,79 @@
   "frames": 25,
   "cols": 5,
   "rows": 5,
-  "impact": 11,
-  "rel": 0.458,
+  "impact": 9,
+  "rel": 0.375,
   "wpt": [
-   -0.163,
-   -0.912
+   -0.237,
+   -0.958
   ],
   "wf": [
-   0.27,
-   0.15
+   0.16,
+   0.12
   ],
-  "maxDiff": 64.17,
+  "maxDiff": 57.19,
   "fig": {
-   "top": 0.0693,
-   "foot": 0.9905,
-   "ax": 0.5141
+   "top": 0.0822,
+   "foot": 0.983,
+   "ax": 0.5215
   },
-  "defects": [
-   "raw_edge_clip"
-  ],
+  "defects": [],
   "crop": null,
   "ho": {
    "top": [
     [
-     11,
-     0.293,
-     0.42
-    ]
-   ],
-   "right": [
-    [
-     12,
-     0.482,
-     0.79
+     9,
+     0.158,
+     1.0
     ],
     [
-     13,
-     0.452,
-     0.56
+     12,
+     0.196,
+     0.44
     ]
    ],
-   "col": "#ffaf8d"
+   "left": [
+    [
+     9,
+     0.106,
+     0.25
+    ],
+    [
+     12,
+     0.055,
+     0.24
+    ]
+   ],
+   "col": "#ffbf88"
   },
-  "q": 78,
+  "q": 79,
   "bodyPx": 198,
-  "bodyPxF": 198.06,
+  "bodyPxF": 198.18,
   "v": 21,
   "live": {
    "key": "hyp",
    "kb": 220.4,
    "ramMb": 4.28,
-   "kbPct": 100,
-   "ramPct": 63
+   "kbPct": 99,
+   "ramPct": 64
   },
   "mob": {
    "file": "seeker-bt-hyp-mob.webp",
-   "w": 132,
-   "h": 215,
-   "kb": 220.3,
-   "ramMb": 2.71
+   "w": 130,
+   "h": 220,
+   "kb": 218.2,
+   "ramMb": 2.73
   },
   "lite": {
    "file": "seeker-bt-hyp-lite.webp",
-   "w": 92,
-   "h": 150,
-   "kb": 120.8,
-   "ramMb": 1.32
+   "w": 91,
+   "h": 154,
+   "kb": 118.8,
+   "ramMb": 1.34
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 884 px 216115 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 126, 173, 212] sat [1.021, 1.014]"
+   "tone aligned: inliers 890 px 216109 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 126, 173, 212] sat [1.014, 1.009]"
   ],
   "byEye": true
  },
