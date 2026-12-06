@@ -425,5 +425,9 @@
 "circe_bt_idle": "new",
 "circe_bt_atk": "new",
 "circe_bt_sup": "new",
-"circe_bt_hyp": "new"
+"circe_bt_hyp": "new",
+"catthief_bt_idle": "new",
+"catthief_bt_atk": "new",
+"catthief_bt_sup": "new",
+"catthief_bt_hyp": "new"
 }

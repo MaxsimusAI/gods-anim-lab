@@ -47062,5 +47062,304 @@
    "tone aligned: inliers 1170 px 327020 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.072, 1.042]"
   ],
   "byEye": true
+ },
+ "catthief_bt_idle": {
+  "id": "catthief_bt_idle",
+  "srcRes": "680x1388",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.517,
+   0.413
+  ],
+  "maxDiff": 15.18,
+  "fig": {
+   "top": 0.0592,
+   "foot": 0.9906,
+   "ax": 0.5174
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 91,
+  "bodyPx": 198,
+  "bodyPxF": 198.39,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 78,
+   "ramPct": 38
+  },
+  "mob": {
+   "file": "catthief-bt-idle-mob.webp",
+   "w": 91,
+   "h": 213,
+   "kb": 278.4,
+   "ramMb": 1.85
+  },
+  "lite": {
+   "file": "catthief-bt-idle-lite.webp",
+   "w": 64,
+   "h": 149,
+   "kb": 162.6,
+   "ramMb": 0.91
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1050 px 259745 corr 0.998 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.074, 1.028]"
+  ]
+ },
+ "catthief_bt_atk": {
+  "id": "catthief_bt_atk",
+  "srcRes": "680x1388",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 11,
+  "rel": 0.458,
+  "wpt": [
+   0.204,
+   -0.447
+  ],
+  "wf": [
+   0.855,
+   0.584
+  ],
+  "maxDiff": 50.97,
+  "fig": {
+   "top": 0.0855,
+   "foot": 0.9878,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "B",
+  "ho": {
+   "top": [
+    [
+     10,
+     0.073,
+     0.07
+    ]
+   ],
+   "left": [
+    [
+     10,
+     0.158,
+     0.31
+    ]
+   ],
+   "right": [
+    [
+     11,
+     0.638,
+     0.25
+    ],
+    [
+     12,
+     0.631,
+     0.06
+    ]
+   ],
+   "col": "#e071ff"
+  },
+  "q": 81,
+  "bodyPx": 199,
+  "bodyPxF": 198.51,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 99,
+   "ramPct": 60
+  },
+  "mob": {
+   "file": "catthief-bt-atk-mob.webp",
+   "w": 114,
+   "h": 220,
+   "kb": 219.6,
+   "ramMb": 2.39
+  },
+  "lite": {
+   "file": "catthief-bt-atk-lite.webp",
+   "w": 80,
+   "h": 154,
+   "kb": 122.5,
+   "ramMb": 1.17
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 940 px 259152 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 212] sat [1.072, 1.024]"
+  ]
+ },
+ "catthief_bt_sup": {
+  "id": "catthief_bt_sup",
+  "srcRes": "680x1388",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 11,
+  "rel": 0.458,
+  "wpt": [
+   0.099,
+   -0.483
+  ],
+  "wf": [
+   0.672,
+   0.541
+  ],
+  "maxDiff": 36.99,
+  "fig": {
+   "top": 0.06,
+   "foot": 0.9906,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": {
+   "right": [
+    [
+     16,
+     0.421,
+     0.1
+    ],
+    [
+     17,
+     0.328,
+     0.09
+    ],
+    [
+     18,
+     0.308,
+     0.23
+    ]
+   ],
+   "col": "#ffb78d"
+  },
+  "q": 85,
+  "bodyPx": 198,
+  "bodyPxF": 198.22,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 100,
+   "ramPct": 67
+  },
+  "mob": {
+   "file": "catthief-bt-sup-mob.webp",
+   "w": 114,
+   "h": 213,
+   "kb": 230.8,
+   "ramMb": 2.32
+  },
+  "lite": {
+   "file": "catthief-bt-sup-lite.webp",
+   "w": 80,
+   "h": 149,
+   "kb": 125.2,
+   "ramMb": 1.14
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1018 px 259589 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 212] sat [1.078, 1.027]"
+  ]
+ },
+ "catthief_bt_hyp": {
+  "id": "catthief_bt_hyp",
+  "srcRes": "680x1388",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 11,
+  "rel": 0.458,
+  "wpt": [
+   0.182,
+   -0.753
+  ],
+  "wf": [
+   0.816,
+   0.288
+  ],
+  "maxDiff": 62.33,
+  "fig": {
+   "top": 0.0596,
+   "foot": 0.9852,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": {
+   "left": [
+    [
+     10,
+     0.57,
+     0.11
+    ],
+    [
+     11,
+     0.477,
+     0.3
+    ]
+   ],
+   "right": [
+    [
+     11,
+     0.229,
+     0.34
+    ],
+    [
+     15,
+     0.435,
+     0.11
+    ]
+   ],
+   "col": "#d585ff"
+  },
+  "q": 82,
+  "bodyPx": 198,
+  "bodyPxF": 198.08,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 99,
+   "ramPct": 54
+  },
+  "mob": {
+   "file": "catthief-bt-hyp-mob.webp",
+   "w": 114,
+   "h": 214,
+   "kb": 217.5,
+   "ramMb": 2.33
+  },
+  "lite": {
+   "file": "catthief-bt-hyp-lite.webp",
+   "w": 80,
+   "h": 150,
+   "kb": 120.1,
+   "ramMb": 1.14
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1024 px 259167 corr 0.998 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.074, 1.027]"
+  ]
  }
 }
