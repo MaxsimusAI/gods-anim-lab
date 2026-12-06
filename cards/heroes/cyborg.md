@@ -18,7 +18,7 @@ type: ranged
 idea: three blank shots at the viewer, recoil, gun smoke
 wf: muzzle
 legs: knees bend, weight to the front leg
-takes: take1 AUOy1BI9b3…
+takes: take1 AUOy1BI9b3… · retake1 (starburst flash over head) AeZs-blL59…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet
 
@@ -28,7 +28,7 @@ type: ranged
 idea: red scan line on the visor, one heavy aimed shot (the game draws the shots and the light cuffs)
 wf: muzzle
 legs: firm crouch
-takes: take1 AWAB0hH46r…
+takes: take1 AWAB0hH46r… · retake1 (starburst flash over body) AQf9QuDvsF…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet
 
@@ -38,6 +38,6 @@ type: ranged
 idea: kneels, blue hexagon pattern on the chest plates, rises and fires twice (the game draws the shields and shots)
 wf: muzzle
 legs: kneels and rises
-takes: take1 AfZt7gGU9_…
+takes: take1 AfZt7gGU9_… · retake1 (starburst flash over body) AZMsBfWmDl…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet

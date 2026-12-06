@@ -527,3 +527,11 @@ Done by the executor (no remark of Maxim yet):
 - Stand: the heroes are registered as gods of the group "existing" with `isNewGod` (left arena = the game's static figure),
   stand-only skill copies in `assets/sim-core.js` and generic FX2 signatures in `assets/fx2-stand.js`
   (`pipeline/r279/stand_patch.py`); manifest builder extended (`heroes_279.json`).
+- 07.12.2026, Maxim (relayed by the coordinator): «если уже часть роликов готовы … героев же уже можно делать и вставлять. Зачем
+  условно ждать последний ролик» — each hero is finished on its own (cut, by-eye release frame, stand, stand timing, push) and
+  handed to the game at once; retakes of the others go on in the background.
+- 07.12 executor's findings while cutting: the 13-frame raw grid missed short muzzle flashes; on the cut sheets the gun clips of
+  Seeker, Cyborg and Liquidator showed big white starburst flashes over the head/body (A3). Retakes with «only a thin puff of
+  gray smoke … the gun never lights up with a flash» removed them on Cyborg's super and cut them to single frames elsewhere
+  (proposal for PATTERNS: this phrase for blank shots). Gray background slabs on red/green glow frames (Cleopatra, Cat Thief,
+  Mulan, Queen of Hearts strikes, Beast super) were removed by re-cutting with `"bg": "robust"` + `"desmoke"`.

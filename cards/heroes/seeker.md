@@ -18,7 +18,7 @@ type: ranged
 idea: crouch and two blank pistol shots, gun smoke only (the game draws the shots)
 wf: muzzle
 legs: crouch
-takes: take1 AbSb8mUaGi…
+takes: take1 AbSb8mUaGi… · retake1 (white muzzle flash over the face) Aezt1tjCVw…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet
 

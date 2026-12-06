@@ -18,7 +18,7 @@ type: ranged
 idea: minigun spins and fires a short volley at the viewer (blank: smoke and small sparks)
 wf: barrel tips
 legs: knees bend, weight forward
-takes: take1 AT0AYuYule… · retake1 AbMnZHpucV…
+takes: take1 AT0AYuYule… · retake1 AbMnZHpucV… · retake2 (white flash ~7 frames on the cut sheet) AclRHN1fmr…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet
 
@@ -28,7 +28,7 @@ type: ranged
 idea: red eye flares, barrels spin up, long volley in four recoils
 wf: barrel tips
 legs: low crouch
-takes: take1 ASTqLFyK0G…
+takes: take1 ASTqLFyK0G… · retake1 (white flash ~8 frames on the cut sheet) AY32L5BNma…
 prompt: pipeline/r279/prompts.json (retakes: retakes1_prompts.json, retakes2_prompts.json, retakes3_prompts.json)
 remarks: none yet
 
