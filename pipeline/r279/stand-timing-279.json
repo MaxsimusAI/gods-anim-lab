@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=133",
+ "stand": "http://localhost:8766/app.js?v=134",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -366,6 +366,192 @@
       1100
      ],
      "heals": []
+    }
+   ],
+   "errs": []
+  },
+  "circe:atk": {
+   "arenas": [
+    {
+     "key": "live_bt",
+     "dur": null,
+     "rel": null,
+     "impact": null,
+     "src": null,
+     "ns": false,
+     "prev": false,
+     "sheetT": null,
+     "hold": 0,
+     "hits": [],
+     "heals": []
+    },
+    {
+     "key": "new_bt",
+     "dur": 1.25,
+     "rel": 0.5,
+     "impact": 12,
+     "src": "circe-bt-atk-mob.webp?k=134",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.25,
+      "rel": 0.5,
+      "exp": 0.385,
+      "lag": 0.24,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.24,
+     "hits": [
+      950
+     ],
+     "heals": []
+    },
+    {
+     "key": "new_ti",
+     "dur": 1.25,
+     "rel": 0.5,
+     "impact": 12,
+     "src": "circe-bt-atk-mob.webp?k=134",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.25,
+      "rel": 0.5,
+      "exp": 0.385,
+      "lag": 0.24,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.24,
+     "hits": [
+      950
+     ],
+     "heals": []
+    }
+   ],
+   "errs": []
+  },
+  "circe:sup": {
+   "arenas": [
+    {
+     "key": "live_bt",
+     "dur": null,
+     "rel": null,
+     "impact": null,
+     "src": null,
+     "ns": false,
+     "prev": false,
+     "sheetT": null,
+     "hold": 0,
+     "hits": [],
+     "heals": []
+    },
+    {
+     "key": "new_bt",
+     "dur": 1.5,
+     "rel": 0.542,
+     "impact": 13,
+     "src": "circe-bt-sup-mob.webp?k=134",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.542,
+      "exp": 0.6,
+      "lag": 0.21300000000000008,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.213,
+     "hits": [
+      925
+     ],
+     "heals": []
+    },
+    {
+     "key": "new_ti",
+     "dur": 1.5,
+     "rel": 0.542,
+     "impact": 13,
+     "src": "circe-bt-sup-mob.webp?k=134",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.542,
+      "exp": 0.6,
+      "lag": 0.21300000000000008,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.213,
+     "hits": [
+      925
+     ],
+     "heals": []
+    }
+   ],
+   "errs": []
+  },
+  "circe:hyp": {
+   "arenas": [
+    {
+     "key": "live_bt",
+     "dur": null,
+     "rel": null,
+     "impact": null,
+     "src": null,
+     "ns": false,
+     "prev": false,
+     "sheetT": null,
+     "hold": 0,
+     "hits": [],
+     "heals": []
+    },
+    {
+     "key": "new_bt",
+     "dur": 1.5,
+     "rel": 0.583,
+     "impact": 14,
+     "src": "circe-bt-hyp-mob.webp?k=134",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.583,
+      "exp": 0.6,
+      "lag": 0.27449999999999997,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.2745,
+     "hits": [],
+     "heals": [
+      1025
+     ]
+    },
+    {
+     "key": "new_ti",
+     "dur": 1.5,
+     "rel": 0.583,
+     "impact": 14,
+     "src": "circe-bt-hyp-mob.webp?k=134",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.583,
+      "exp": 0.6,
+      "lag": 0.27449999999999997,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.2745,
+     "hits": [],
+     "heals": [
+      1025
+     ]
     }
    ],
    "errs": []

@@ -421,5 +421,9 @@
 "joan_bt_idle": "new",
 "joan_bt_atk": "new",
 "joan_bt_sup": "new",
-"joan_bt_hyp": "new"
+"joan_bt_hyp": "new",
+"circe_bt_idle": "new",
+"circe_bt_atk": "new",
+"circe_bt_sup": "new",
+"circe_bt_hyp": "new"
 }

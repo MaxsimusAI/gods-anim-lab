@@ -46724,5 +46724,343 @@
    "tone aligned: inliers 1226 px 248288 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.04, 1.052]"
   ],
   "byEye": true
+ },
+ "circe_bt_idle": {
+  "id": "circe_bt_idle",
+  "srcRes": "728x1264",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.487,
+   0.413
+  ],
+  "maxDiff": 19.97,
+  "fig": {
+   "top": 0.0585,
+   "foot": 0.9905,
+   "ax": 0.4872
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 91,
+  "bodyPx": 198,
+  "bodyPxF": 197.58,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 99,
+   "ramPct": 48
+  },
+  "mob": {
+   "file": "circe-bt-idle-mob.webp",
+   "w": 115,
+   "h": 212,
+   "kb": 353.6,
+   "ramMb": 2.33
+  },
+  "lite": {
+   "file": "circe-bt-idle-lite.webp",
+   "w": 80,
+   "h": 148,
+   "kb": 191.9,
+   "ramMb": 1.13
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1184 px 327019 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.073, 1.045]"
+  ]
+ },
+ "circe_bt_atk": {
+  "id": "circe_bt_atk",
+  "srcRes": "728x1264",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 12,
+  "rel": 0.5,
+  "wpt": [
+   -0.225,
+   -0.769
+  ],
+  "wf": [
+   0.15,
+   0.3
+  ],
+  "maxDiff": 50.41,
+  "fig": {
+   "top": 0.0922,
+   "foot": 0.9908,
+   "ax": 0.4888
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "TB",
+  "ho": {
+   "top": [
+    [
+     15,
+     0.24,
+     0.06
+    ]
+   ],
+   "left": [
+    [
+     14,
+     0.254,
+     0.09
+    ],
+    [
+     15,
+     0.253,
+     0.06
+    ],
+    [
+     16,
+     0.692,
+     0.11
+    ]
+   ],
+   "right": [
+    [
+     13,
+     0.175,
+     0.45
+    ],
+    [
+     14,
+     0.19,
+     0.38
+    ],
+    [
+     15,
+     0.459,
+     0.33
+    ],
+    [
+     16,
+     0.808,
+     0.25
+    ]
+   ],
+   "col": "#e324ff"
+  },
+  "q": 67,
+  "bodyPx": 198,
+  "bodyPxF": 197.69,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 99,
+   "ramPct": 69
+  },
+  "mob": {
+   "file": "circe-bt-atk-mob.webp",
+   "w": 131,
+   "h": 220,
+   "kb": 220.0,
+   "ramMb": 2.75
+  },
+  "lite": {
+   "file": "circe-bt-atk-lite.webp",
+   "w": 92,
+   "h": 154,
+   "kb": 122.0,
+   "ramMb": 1.35
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1159 px 327019 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.067, 1.041]"
+  ],
+  "byEye": true
+ },
+ "circe_bt_sup": {
+  "id": "circe_bt_sup",
+  "srcRes": "728x1264",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 13,
+  "rel": 0.542,
+  "wpt": [
+   0.108,
+   -0.669
+  ],
+  "wf": [
+   0.62,
+   0.37
+  ],
+  "maxDiff": 49.29,
+  "fig": {
+   "top": 0.0634,
+   "foot": 0.9906,
+   "ax": 0.4427
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": {
+   "right": [
+    [
+     6,
+     0.175,
+     0.13
+    ],
+    [
+     7,
+     0.163,
+     0.05
+    ],
+    [
+     13,
+     0.269,
+     0.07
+    ],
+    [
+     14,
+     0.312,
+     0.11
+    ],
+    [
+     15,
+     0.292,
+     0.08
+    ],
+    [
+     19,
+     0.526,
+     0.07
+    ]
+   ],
+   "col": "#c775ff"
+  },
+  "q": 74,
+  "bodyPx": 197,
+  "bodyPxF": 197.49,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 100,
+   "ramPct": 71
+  },
+  "mob": {
+   "file": "circe-bt-sup-mob.webp",
+   "w": 120,
+   "h": 213,
+   "kb": 230.4,
+   "ramMb": 2.44
+  },
+  "lite": {
+   "file": "circe-bt-sup-lite.webp",
+   "w": 84,
+   "h": 149,
+   "kb": 126.2,
+   "ramMb": 1.19
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1211 px 327039 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.07, 1.041]"
+  ],
+  "byEye": true
+ },
+ "circe_bt_hyp": {
+  "id": "circe_bt_hyp",
+  "srcRes": "728x1264",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 14,
+  "rel": 0.583,
+  "wpt": [
+   0.191,
+   -0.742
+  ],
+  "wf": [
+   0.78,
+   0.3
+  ],
+  "maxDiff": 45.38,
+  "fig": {
+   "top": 0.0602,
+   "foot": 0.9905,
+   "ax": 0.4972
+  },
+  "defects": [],
+  "crop": null,
+  "ho": {
+   "right": [
+    [
+     15,
+     0.273,
+     0.48
+    ],
+    [
+     16,
+     0.258,
+     0.37
+    ],
+    [
+     17,
+     0.202,
+     0.28
+    ],
+    [
+     18,
+     0.181,
+     0.37
+    ],
+    [
+     19,
+     0.186,
+     0.22
+    ]
+   ],
+   "col": "#df80fe"
+  },
+  "q": 70,
+  "bodyPx": 197,
+  "bodyPxF": 197.22,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 98,
+   "ramPct": 63
+  },
+  "mob": {
+   "file": "circe-bt-hyp-mob.webp",
+   "w": 133,
+   "h": 212,
+   "kb": 215.3,
+   "ramMb": 2.69
+  },
+  "lite": {
+   "file": "circe-bt-hyp-lite.webp",
+   "w": 93,
+   "h": 148,
+   "kb": 120.4,
+   "ramMb": 1.31
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 1170 px 327020 corr 0.998 curve 40/80/124/170/210 -> [40, 81, 127, 173, 213] sat [1.072, 1.042]"
+  ],
+  "byEye": true
  }
 }
