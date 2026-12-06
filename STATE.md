@@ -42,7 +42,9 @@ Clip and game effect are tracked separately. "12.11 take" = the sheet under `ass
   Seeker super (idol beams) and ult (upward shots), Cyborg super (thigh shotgun) and ult (visor laser), Red Riding Hood ult
   (thrown hatchet caught on return), Liquidator super (laser sight + burst) and ult (grenades), Beast ult (shoulder
   rockets); each handed to the coordinator with stand timing. Table, release frames and defects in LOG.md 07.12 morning.
-  Kling round 2: 14 jobs, 420 credits; task total 2 730 of 4 500. Open: big muzzle flash on Liquidator super frame 12
+  Round 2b (coordinator's acceptance check): Seeker strike (smooth wind-up, three smoke-only shots) and Liquidator ult
+  (square to the viewer, two grenades tossed straight up) re-shot, stand v154-v155.
+  Kling round 2: 14 jobs, 420 credits; round 2b: 5 jobs, 150 credits; task total 2 880. Open: big muzzle flash on Liquidator super frame 12
   (two retakes used); small light tints on Seeker ult, Cyborg ult, Beast ult shot frames; the other items of Maxim's list
   (damage on supers, melee leaps, links between action and damage, no stray lightning) are game effects for the coordinator.
 - Source videos: in the Kling history (ids in `pipeline/r279/kling_tasks_0612.json`); working copies only on the executor's machine.

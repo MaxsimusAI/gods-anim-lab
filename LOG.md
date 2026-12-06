@@ -624,3 +624,18 @@ Credits: round 2 = 14 jobs x 30 = 420 (10 takes + 4 retakes), none refused. Task
 CHECK (for PATTERNS): a gun shot in Kling almost always comes with a muzzle flash, even with «never lights up with a
 flash», on a minigun in all three takes; on pistols and the shotgun the phrase held. A dark gun aimed at the viewer is
 foreshortened and disappears on dark armour - have it held across the body, silver parts named.
+
+## 2026-12-07 — task 279 round 2b: two more re-shoots from the coordinator's acceptance check (stand v154-v155)
+
+Prompts `pipeline/r279/round2b_prompts.json` (gen_round2b.py; keys with #2/#3 are the retakes, reasons in the comments).
+
+| Clip | Takes | Used | Release frame, wf | Now | Defect left |
+| --- | --- | --- | --- | --- | --- |
+| seeker_bt_atk | 2 | 2 | 8, muzzle (0.25, 0.07) | small knee bend, pistol up, three quick shots to the side, smoke only, slow return | standing-to-half-crouch step between frames 4 and 5 still visible (much smaller than the old deep-crouch snap at 3-4); warm leg tint on 8 and 13 |
+| liquidator_bt_hyp | 3 | 3 | 10, raised hand (0.6, 0.03) | square to the viewer, looks up, tosses two grenades straight up (10, 15) | grenades leave too fast for the sheet |
+
+Rejected: seeker take 1 (four orange muzzle flashes lighting her body); liquidator take 1 (still turns three-quarter to
+screen-left after each throw), retake 1 (square to the viewer, but only one grenade). What worked for "no side turn": a short
+forearm flick straight up «like tossing a ball up, without swinging his shoulder back» instead of an overhand lob.
+
+Credits: 5 jobs x 30 = 150 (the whole 150 allowed). Round 2 + 2b = 570; task 279 in all 2 880.
