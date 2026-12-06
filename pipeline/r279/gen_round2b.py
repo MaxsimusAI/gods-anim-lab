@@ -28,5 +28,11 @@ s = R['liquidator_bt_hyp']
 a = s.index('Release:'); b = s.index('Recovery,')
 R['liquidator_bt_hyp#2'] = s[:a] + ('Release: he looks up and tosses the grenade straight up over his head with a short quick flick of his left forearm, like tossing a ball up, without swinging his shoulder back, and it flies out of the top of the picture; '
     'at once he pulls a second grenade and tosses it straight up the same way; his knees bend with each toss while his hips, chest and face stay square to the viewer the whole time. ') + s[b:]
+# liquidator_bt_hyp retake 2: retake 1 stays square to the viewer but tosses only one grenade
+s = R['liquidator_bt_hyp#2']
+a = s.index('Release:'); b = s.index('Recovery,')
+R['liquidator_bt_hyp#3'] = s[:a] + ('Release: he looks up and tosses the first grenade straight up over his head with a short quick flick of his left forearm, like tossing a ball up, and it flies out of the top of the picture; '
+    'then his left hand goes back to the bandolier, pulls a second round grenade and tosses it straight up over his head in the same way, so two grenades fly up one after the other; '
+    'his knees bend with each toss while his hips, chest and face stay square to the viewer the whole time. ') + s[b:]
 json.dump(R, open(os.path.join(HERE, 'round2b_prompts.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
 print(len(R), 'prompts')
