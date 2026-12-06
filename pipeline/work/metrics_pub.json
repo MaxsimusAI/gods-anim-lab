@@ -47361,5 +47361,328 @@
   "tone": [
    "tone aligned: inliers 1024 px 259167 corr 0.998 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.074, 1.027]"
   ]
+ },
+ "mulan_bt_idle": {
+  "id": "mulan_bt_idle",
+  "srcRes": "772x1220",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.561,
+   0.417
+  ],
+  "maxDiff": 30.84,
+  "fig": {
+   "top": 0.0664,
+   "foot": 0.9902,
+   "ax": 0.561
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": null,
+  "q": 91,
+  "bodyPx": 198,
+  "bodyPxF": 197.69,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 91,
+   "ramPct": 55
+  },
+  "mob": {
+   "file": "mulan-bt-idle-mob.webp",
+   "w": 131,
+   "h": 214,
+   "kb": 325.6,
+   "ramMb": 2.67
+  },
+  "lite": {
+   "file": "mulan-bt-idle-lite.webp",
+   "w": 92,
+   "h": 150,
+   "kb": 194.3,
+   "ramMb": 1.32
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 885 px 205382 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.045, 1.051]"
+  ]
+ },
+ "mulan_bt_atk": {
+  "id": "mulan_bt_atk",
+  "srcRes": "772x1220",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 8,
+  "rel": 0.333,
+  "wpt": [
+   0.258,
+   -0.601
+  ],
+  "wf": [
+   0.85,
+   0.45
+  ],
+  "maxDiff": 64.21,
+  "fig": {
+   "top": 0.0913,
+   "foot": 0.9905,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "TB",
+  "ho": {
+   "top": [
+    [
+     11,
+     0.287,
+     1.0
+    ],
+    [
+     13,
+     0.8,
+     0.83
+    ],
+    [
+     14,
+     0.738,
+     0.29
+    ]
+   ],
+   "left": [
+    [
+     8,
+     0.479,
+     0.13
+    ],
+    [
+     9,
+     0.442,
+     0.11
+    ],
+    [
+     11,
+     0.177,
+     0.65
+    ],
+    [
+     12,
+     0.266,
+     0.15
+    ],
+    [
+     15,
+     0.56,
+     0.14
+    ]
+   ],
+   "right": [
+    [
+     8,
+     0.323,
+     0.67
+    ],
+    [
+     9,
+     0.421,
+     0.06
+    ],
+    [
+     12,
+     0.756,
+     0.09
+    ],
+    [
+     13,
+     0.115,
+     0.33
+    ],
+    [
+     14,
+     0.397,
+     0.88
+    ],
+    [
+     15,
+     0.587,
+     0.2
+    ]
+   ],
+   "col": "#ff4e4a"
+  },
+  "q": 74,
+  "bodyPx": 198,
+  "bodyPxF": 197.82,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 98,
+   "ramPct": 77
+  },
+  "mob": {
+   "file": "mulan-bt-atk-mob.webp",
+   "w": 146,
+   "h": 220,
+   "kb": 218.5,
+   "ramMb": 3.06
+  },
+  "lite": {
+   "file": "mulan-bt-atk-lite.webp",
+   "w": 102,
+   "h": 154,
+   "kb": 120.3,
+   "ramMb": 1.5
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 867 px 205098 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 214] sat [1.042, 1.048]"
+  ],
+  "byEye": true
+ },
+ "mulan_bt_sup": {
+  "id": "mulan_bt_sup",
+  "srcRes": "772x1220",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 8,
+  "rel": 0.333,
+  "wpt": [
+   0.253,
+   -0.572
+  ],
+  "wf": [
+   0.842,
+   0.455
+  ],
+  "maxDiff": 49.16,
+  "fig": {
+   "top": 0.0691,
+   "foot": 0.9706,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": null,
+  "q": 74,
+  "bodyPx": 197,
+  "bodyPxF": 197.43,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 96,
+   "ramPct": 89
+  },
+  "mob": {
+   "file": "mulan-bt-sup-mob.webp",
+   "w": 146,
+   "h": 219,
+   "kb": 221.4,
+   "ramMb": 3.05
+  },
+  "lite": {
+   "file": "mulan-bt-sup-lite.webp",
+   "w": 102,
+   "h": 153,
+   "kb": 126.9,
+   "ramMb": 1.49
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 875 px 205411 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.045, 1.052]"
+  ]
+ },
+ "mulan_bt_hyp": {
+  "id": "mulan_bt_hyp",
+  "srcRes": "772x1220",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 12,
+  "rel": 0.5,
+  "wpt": [
+   0.263,
+   -0.479
+  ],
+  "wf": [
+   0.856,
+   0.543
+  ],
+  "maxDiff": 67.25,
+  "fig": {
+   "top": 0.0749,
+   "foot": 0.9741,
+   "ax": 0.5
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": "B",
+  "ho": {
+   "left": [
+    [
+     12,
+     0.476,
+     0.39
+    ]
+   ],
+   "right": [
+    [
+     11,
+     0.321,
+     0.28
+    ]
+   ],
+   "col": "#ff6b72"
+  },
+  "q": 74,
+  "bodyPx": 198,
+  "bodyPxF": 197.82,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 96,
+   "ramPct": 71
+  },
+  "mob": {
+   "file": "mulan-bt-hyp-mob.webp",
+   "w": 146,
+   "h": 220,
+   "kb": 210.8,
+   "ramMb": 3.06
+  },
+  "lite": {
+   "file": "mulan-bt-hyp-lite.webp",
+   "w": 102,
+   "h": 154,
+   "kb": 120.6,
+   "ramMb": 1.5
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 904 px 205033 corr 0.997 curve 40/80/124/170/210 -> [39, 81, 127, 173, 215] sat [1.044, 1.051]"
+  ]
  }
 }
