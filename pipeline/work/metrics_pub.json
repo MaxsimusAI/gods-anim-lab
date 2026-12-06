@@ -48979,5 +48979,262 @@
   "tone": [
    "tone aligned: inliers 1443 px 312083 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 127, 173, 214] sat [1.038, 1.038]"
   ]
+ },
+ "seeker_bt_idle": {
+  "id": "seeker_bt_idle",
+  "srcRes": "728x1244",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 0,
+  "rel": 0.0,
+  "wpt": [
+   0.0,
+   -0.62
+  ],
+  "wf": [
+   0.52,
+   0.416
+  ],
+  "maxDiff": 24.07,
+  "fig": {
+   "top": 0.0644,
+   "foot": 0.9895,
+   "ax": 0.5205
+  },
+  "defects": [],
+  "crop": null,
+  "ho": null,
+  "q": 91,
+  "bodyPx": 198,
+  "bodyPxF": 197.97,
+  "v": 21,
+  "live": {
+   "key": "idle",
+   "kb": 356.4,
+   "ramMb": 4.895,
+   "kbPct": 82,
+   "ramPct": 48
+  },
+  "mob": {
+   "file": "seeker-bt-idle-mob.webp",
+   "w": 114,
+   "h": 214,
+   "kb": 292.0,
+   "ramMb": 2.33
+  },
+  "lite": {
+   "file": "seeker-bt-idle-lite.webp",
+   "w": 80,
+   "h": 150,
+   "kb": 179.9,
+   "ramMb": 1.14
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 885 px 216081 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 127, 173, 212] sat [1.017, 1.012]"
+  ]
+ },
+ "seeker_bt_atk": {
+  "id": "seeker_bt_atk",
+  "srcRes": "728x1244",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 6,
+  "rel": 0.25,
+  "wpt": [
+   -0.141,
+   -0.763
+  ],
+  "wf": [
+   0.3,
+   0.28
+  ],
+  "maxDiff": 50.15,
+  "fig": {
+   "top": 0.0669,
+   "foot": 0.9678,
+   "ax": 0.5291
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": null,
+  "q": 81,
+  "bodyPx": 198,
+  "bodyPxF": 198.2,
+  "v": 21,
+  "live": {
+   "key": "atk",
+   "kb": 222.8,
+   "ramMb": 3.97,
+   "kbPct": 99,
+   "ramPct": 64
+  },
+  "mob": {
+   "file": "seeker-bt-atk-mob.webp",
+   "w": 122,
+   "h": 220,
+   "kb": 221.6,
+   "ramMb": 2.56
+  },
+  "lite": {
+   "file": "seeker-bt-atk-lite.webp",
+   "w": 85,
+   "h": 154,
+   "kb": 121.2,
+   "ramMb": 1.25
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 876 px 216117 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 126, 172, 212] sat [1.017, 1.012]"
+  ],
+  "byEye": true
+ },
+ "seeker_bt_sup": {
+  "id": "seeker_bt_sup",
+  "srcRes": "728x1244",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 12,
+  "rel": 0.5,
+  "wpt": [
+   0.004,
+   -0.531
+  ],
+  "wf": [
+   0.52,
+   0.5
+  ],
+  "maxDiff": 67.27,
+  "fig": {
+   "top": 0.0661,
+   "foot": 0.9904,
+   "ax": 0.5134
+  },
+  "defects": [],
+  "crop": null,
+  "ho": {
+   "right": [
+    [
+     13,
+     0.531,
+     0.61
+    ]
+   ],
+   "col": "#ffb797"
+  },
+  "q": 82,
+  "bodyPx": 198,
+  "bodyPxF": 197.8,
+  "v": 21,
+  "live": {
+   "key": "sup",
+   "kb": 231.0,
+   "ramMb": 3.44,
+   "kbPct": 99,
+   "ramPct": 71
+  },
+  "mob": {
+   "file": "seeker-bt-sup-mob.webp",
+   "w": 119,
+   "h": 214,
+   "kb": 229.4,
+   "ramMb": 2.43
+  },
+  "lite": {
+   "file": "seeker-bt-sup-lite.webp",
+   "w": 83,
+   "h": 150,
+   "kb": 126.4,
+   "ramMb": 1.19
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 873 px 216106 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 126, 173, 212] sat [1.013, 1.01]"
+  ],
+  "byEye": true
+ },
+ "seeker_bt_hyp": {
+  "id": "seeker_bt_hyp",
+  "srcRes": "728x1244",
+  "frames": 25,
+  "cols": 5,
+  "rows": 5,
+  "impact": 11,
+  "rel": 0.458,
+  "wpt": [
+   -0.163,
+   -0.912
+  ],
+  "wf": [
+   0.27,
+   0.15
+  ],
+  "maxDiff": 64.17,
+  "fig": {
+   "top": 0.0693,
+   "foot": 0.9905,
+   "ax": 0.5141
+  },
+  "defects": [
+   "raw_edge_clip"
+  ],
+  "crop": null,
+  "ho": {
+   "top": [
+    [
+     11,
+     0.293,
+     0.42
+    ]
+   ],
+   "right": [
+    [
+     12,
+     0.482,
+     0.79
+    ],
+    [
+     13,
+     0.452,
+     0.56
+    ]
+   ],
+   "col": "#ffaf8d"
+  },
+  "q": 78,
+  "bodyPx": 198,
+  "bodyPxF": 198.06,
+  "v": 21,
+  "live": {
+   "key": "hyp",
+   "kb": 220.4,
+   "ramMb": 4.28,
+   "kbPct": 100,
+   "ramPct": 63
+  },
+  "mob": {
+   "file": "seeker-bt-hyp-mob.webp",
+   "w": 132,
+   "h": 215,
+   "kb": 220.3,
+   "ramMb": 2.71
+  },
+  "lite": {
+   "file": "seeker-bt-hyp-lite.webp",
+   "w": 92,
+   "h": 150,
+   "kb": 120.8,
+   "ramMb": 1.32
+  },
+  "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
+  "tone": [
+   "tone aligned: inliers 884 px 216115 corr 0.995 curve 40/80/124/170/210 -> [39, 81, 126, 173, 212] sat [1.021, 1.014]"
+  ],
+  "byEye": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=140",
+ "stand": "http://localhost:8766/app.js?v=141",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -1698,6 +1698,194 @@
      "hold": 0.0255,
      "hits": [
       787
+     ],
+     "heals": []
+    }
+   ],
+   "errs": []
+  },
+  "seeker:atk": {
+   "arenas": [
+    {
+     "key": "live_bt",
+     "dur": null,
+     "rel": null,
+     "impact": null,
+     "src": null,
+     "ns": false,
+     "prev": false,
+     "sheetT": null,
+     "hold": 0,
+     "hits": [],
+     "heals": []
+    },
+    {
+     "key": "new_bt",
+     "dur": 1.54,
+     "rel": 0.25,
+     "impact": 6,
+     "src": "seeker-bt-atk-mob.webp?k=141",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.54,
+      "rel": 0.25,
+      "exp": 0.385,
+      "lag": 0,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0,
+     "hits": [
+      712
+     ],
+     "heals": []
+    },
+    {
+     "key": "new_ti",
+     "dur": 1.54,
+     "rel": 0.25,
+     "impact": 6,
+     "src": "seeker-bt-atk-mob.webp?k=141",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.54,
+      "rel": 0.25,
+      "exp": 0.385,
+      "lag": 0,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0,
+     "hits": [
+      712
+     ],
+     "heals": []
+    }
+   ],
+   "errs": []
+  },
+  "seeker:sup": {
+   "arenas": [
+    {
+     "key": "live_bt",
+     "dur": null,
+     "rel": null,
+     "impact": null,
+     "src": null,
+     "ns": false,
+     "prev": false,
+     "sheetT": null,
+     "hold": 0,
+     "hits": [],
+     "heals": []
+    },
+    {
+     "key": "new_bt",
+     "dur": 1.5,
+     "rel": 0.5,
+     "impact": 12,
+     "src": "seeker-bt-sup-mob.webp?k=141",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.5,
+      "exp": 0.6,
+      "lag": 0.15000000000000002,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.15,
+     "hits": [
+      862,
+      912
+     ],
+     "heals": []
+    },
+    {
+     "key": "new_ti",
+     "dur": 1.5,
+     "rel": 0.5,
+     "impact": 12,
+     "src": "seeker-bt-sup-mob.webp?k=141",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.5,
+      "exp": 0.6,
+      "lag": 0.15000000000000002,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.15,
+     "hits": [
+      862,
+      912
+     ],
+     "heals": []
+    }
+   ],
+   "errs": []
+  },
+  "seeker:hyp": {
+   "arenas": [
+    {
+     "key": "live_bt",
+     "dur": null,
+     "rel": null,
+     "impact": null,
+     "src": null,
+     "ns": false,
+     "prev": false,
+     "sheetT": null,
+     "hold": 0,
+     "hits": [],
+     "heals": []
+    },
+    {
+     "key": "new_bt",
+     "dur": 1.5,
+     "rel": 0.458,
+     "impact": 11,
+     "src": "seeker-bt-hyp-mob.webp?k=141",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.458,
+      "exp": 0.6,
+      "lag": 0.08700000000000008,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.087,
+     "hits": [
+      837
+     ],
+     "heals": []
+    },
+    {
+     "key": "new_ti",
+     "dur": 1.5,
+     "rel": 0.458,
+     "impact": 11,
+     "src": "seeker-bt-hyp-mob.webp?k=141",
+     "ns": true,
+     "prev": false,
+     "sheetT": {
+      "dur": 1.5,
+      "rel": 0.458,
+      "exp": 0.6,
+      "lag": 0.08700000000000008,
+      "wait": 0,
+      "stretched": false
+     },
+     "hold": 0.087,
+     "hits": [
+      837
      ],
      "heals": []
     }
