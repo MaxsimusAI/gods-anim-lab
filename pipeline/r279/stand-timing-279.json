@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=148",
+ "stand": "http://localhost:8766/app.js?v=149",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -968,7 +968,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "redhood-bt-atk-mob.webp?k=137",
+     "src": "redhood-bt-atk-mob.webp?k=149",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -990,7 +990,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "redhood-bt-atk-mob.webp?k=137",
+     "src": "redhood-bt-atk-mob.webp?k=149",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1030,7 +1030,7 @@
      "dur": 1.5,
      "rel": 0.417,
      "impact": 10,
-     "src": "redhood-bt-sup-mob.webp?k=137",
+     "src": "redhood-bt-sup-mob.webp?k=149",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1052,7 +1052,7 @@
      "dur": 1.5,
      "rel": 0.417,
      "impact": 10,
-     "src": "redhood-bt-sup-mob.webp?k=137",
+     "src": "redhood-bt-sup-mob.webp?k=149",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1090,44 +1090,44 @@
     {
      "key": "new_bt",
      "dur": 1.5,
-     "rel": 0.708,
-     "impact": 17,
-     "src": "redhood-bt-hyp-mob.webp?k=137",
+     "rel": 0.542,
+     "impact": 13,
+     "src": "redhood-bt-hyp-mob.webp?k=149",
      "ns": true,
      "prev": false,
      "sheetT": {
       "dur": 1.5,
-      "rel": 0.708,
+      "rel": 0.542,
       "exp": 0.6,
-      "lag": 0.46199999999999986,
+      "lag": 0.21300000000000008,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0.462,
+     "hold": 0.213,
      "hits": [
-      1212
+      975
      ],
      "heals": []
     },
     {
      "key": "new_ti",
      "dur": 1.5,
-     "rel": 0.708,
-     "impact": 17,
-     "src": "redhood-bt-hyp-mob.webp?k=137",
+     "rel": 0.542,
+     "impact": 13,
+     "src": "redhood-bt-hyp-mob.webp?k=149",
      "ns": true,
      "prev": false,
      "sheetT": {
       "dur": 1.5,
-      "rel": 0.708,
+      "rel": 0.542,
       "exp": 0.6,
-      "lag": 0.46199999999999986,
+      "lag": 0.21300000000000008,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0.462,
+     "hold": 0.213,
      "hits": [
-      1212
+      975
      ],
      "heals": []
     }
