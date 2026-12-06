@@ -1,5 +1,5 @@
 {
- "stand": "http://localhost:8766/app.js?v=149",
+ "stand": "http://localhost:8766/app.js?v=150",
  "note": "Output of tools/art/kling/stand-survey.py (game) run on this lab for the task 279 heroes, merged per hero; same format as tools/art/kling/stand-timing.json - merge its \"actions\" into that file before import-lab.py.",
  "actions": {
   "cleopatra:atk": {
@@ -1342,7 +1342,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "beast-bt-atk-mob.webp?k=139",
+     "src": "beast-bt-atk-mob.webp?k=150",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1364,7 +1364,7 @@
      "dur": 1.25,
      "rel": 0.5,
      "impact": 12,
-     "src": "beast-bt-atk-mob.webp?k=139",
+     "src": "beast-bt-atk-mob.webp?k=150",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1404,7 +1404,7 @@
      "dur": 1.5,
      "rel": 0.542,
      "impact": 13,
-     "src": "beast-bt-sup-mob.webp?k=139",
+     "src": "beast-bt-sup-mob.webp?k=150",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1429,7 +1429,7 @@
      "dur": 1.5,
      "rel": 0.542,
      "impact": 13,
-     "src": "beast-bt-sup-mob.webp?k=139",
+     "src": "beast-bt-sup-mob.webp?k=150",
      "ns": true,
      "prev": false,
      "sheetT": {
@@ -1469,49 +1469,49 @@
     },
     {
      "key": "new_bt",
-     "dur": 1.5,
-     "rel": 0.5,
-     "impact": 12,
-     "src": "beast-bt-hyp-mob.webp?k=139",
+     "dur": 1.802,
+     "rel": 0.333,
+     "impact": 8,
+     "src": "beast-bt-hyp-mob.webp?k=150",
      "ns": true,
      "prev": false,
      "sheetT": {
-      "dur": 1.5,
-      "rel": 0.5,
+      "dur": 1.8018018018018016,
+      "rel": 0.333,
       "exp": 0.6,
-      "lag": 0.15000000000000002,
+      "lag": 0,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0.15,
+     "hold": 0,
      "hits": [
-      912,
-      1037,
-      1162
+      762,
+      887,
+      1012
      ],
      "heals": []
     },
     {
      "key": "new_ti",
-     "dur": 1.5,
-     "rel": 0.5,
-     "impact": 12,
-     "src": "beast-bt-hyp-mob.webp?k=139",
+     "dur": 1.802,
+     "rel": 0.333,
+     "impact": 8,
+     "src": "beast-bt-hyp-mob.webp?k=150",
      "ns": true,
      "prev": false,
      "sheetT": {
-      "dur": 1.5,
-      "rel": 0.5,
+      "dur": 1.8018018018018016,
+      "rel": 0.333,
       "exp": 0.6,
-      "lag": 0.15000000000000002,
+      "lag": 0,
       "wait": 0,
       "stretched": false
      },
-     "hold": 0.15,
+     "hold": 0,
      "hits": [
-      912,
-      1037,
-      1162
+      762,
+      887,
+      1012
      ],
      "heals": []
     }

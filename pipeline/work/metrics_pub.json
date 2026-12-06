@@ -48523,109 +48523,86 @@
   "frames": 25,
   "cols": 5,
   "rows": 5,
-  "impact": 12,
-  "rel": 0.5,
+  "impact": 8,
+  "rel": 0.333,
   "wpt": [
-   0.316,
-   -0.582
+   0.163,
+   -0.937
   ],
   "wf": [
-   0.886,
-   0.449
+   0.72,
+   0.12
   ],
-  "maxDiff": 71.21,
+  "maxDiff": 49.55,
   "fig": {
-   "top": 0.0728,
-   "foot": 0.9718,
-   "ax": 0.5
+   "top": 0.0611,
+   "foot": 0.9906,
+   "ax": 0.5152
   },
   "defects": [
    "raw_edge_clip"
   ],
-  "crop": "B",
+  "crop": null,
   "ho": {
    "top": [
     [
+     8,
+     0.832,
+     1.0
+    ],
+    [
      10,
-     0.72,
-     0.27
+     0.851,
+     0.22
     ],
     [
      11,
      0.794,
-     0.34
+     0.96
     ],
     [
-     12,
-     0.839,
+     13,
+     0.89,
+     0.1
+    ],
+    [
+     14,
+     0.777,
      1.0
     ]
    ],
-   "left": [
-    [
-     9,
-     0.177,
-     0.49
-    ],
-    [
-     10,
-     0.21,
-     0.22
-    ],
-    [
-     12,
-     0.65,
-     0.14
-    ]
-   ],
-   "right": [
-    [
-     8,
-     0.619,
-     0.32
-    ],
-    [
-     11,
-     0.228,
-     0.79
-    ],
-    [
-     12,
-     0.241,
-     0.53
-    ]
-   ],
-   "col": "#52fbff"
+   "col": "#8afffc"
   },
-  "q": 73,
+  "q": 71,
   "bodyPx": 198,
-  "bodyPxF": 197.78,
+  "bodyPxF": 197.98,
   "v": 21,
   "live": {
    "key": "hyp",
    "kb": 220.4,
    "ramMb": 4.28,
-   "kbPct": 99,
-   "ramPct": 79
+   "kbPct": 100,
+   "ramPct": 75
   },
   "mob": {
    "file": "beast-bt-hyp-mob.webp",
-   "w": 162,
-   "h": 220,
-   "kb": 219.3,
-   "ramMb": 3.4
+   "w": 158,
+   "h": 213,
+   "kb": 219.7,
+   "ramMb": 3.21
   },
   "lite": {
    "file": "beast-bt-hyp-lite.webp",
-   "w": 113,
-   "h": 154,
-   "kb": 119.2,
-   "ramMb": 1.66
+   "w": 111,
+   "h": 149,
+   "kb": 121.0,
+   "ramMb": 1.58
   },
   "prep": "sharp cut (full frames, denoise, tone 60 % to the master art, unsharp, tuned WebP, cap 120 % of the median live sheet) - cut279.py",
   "tone": [
-   "tone aligned: inliers 743 px 217837 corr 0.996 curve 40/80/124/170/210 -> [40, 81, 127, 174, 214] sat [1.027, 1.02]"
-  ]
+   "tone aligned: inliers 784 px 217891 corr 0.996 curve 40/80/124/170/210 -> [39, 81, 127, 174, 214] sat [1.028, 1.021]"
+  ],
+  "byEye": true
  },
  "hippolyta_bt_idle": {
   "id": "hippolyta_bt_idle",
