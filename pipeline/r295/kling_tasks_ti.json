@@ -1,0 +1,306 @@
+{
+ "model": "kling-video-v4_0",
+ "settings": "3 s, 720p, imageCount 1, first = tail = tight picture, 30 credits per clip",
+ "jobs": [
+  {
+   "clip": "cleopatra_ti_idle",
+   "id": "AVgNRTkX6nRz6YsSUG4rgxoHvBlXGI3geL6acGwaqO9flrNc8osZwxWnBDMNEv3EC9yLURKd",
+   "at": "2026-12-10 20:49",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_ti_atk",
+   "id": "AVQee_9fGGMHuEpCERL5mvNlt_Hwdzs0EsbBGEXq4vL_MWszyeIrEwSJH162QUtO_2iSS5m4",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_ti_sup",
+   "id": "AdzRkL41-w-9je9CGKtWvityRaUNGG7XoUoiRI4DxUyCnFTSFHukYDjxnCoii9zIRCqdjOvR",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "cleopatra_ti_hyp",
+   "id": "AeitTnIGK4c3o19Z8GcV3z85nYDdK9p79aAqMl_7sMnVnoHkW1ctfm-R0zxhpcvYpoPuOQMu",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_ti_idle",
+   "id": "AQ9_e70Rrhw8LDMxU1M4bHyWmjTFsYpkEbG0P40iN2uihVrBsx_m_0ZwBe6VUtjCOO6kd2dF",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_ti_atk",
+   "id": "AeqJI9U1btmbeI4npjzHezOn9ENfuT2iYCiw_UiogREZFDWUY3WvY-yQVYSEyL_hI8n7XI5E",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_ti_sup",
+   "id": "AT5R36AkcE49szLmC0XYx5dfslsyrLeT0ZDd5F_5AT2sZwR0qhnPmTeA5YSiThBBVG2iKsSR",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "joan_ti_hyp",
+   "id": "ARlStBmKcbzGQECQ7OjvBt3CphLYrmtT30_qKQfo79G8re6XiL-gG0wnb1NmVE-QNhdqaoC3",
+   "at": "2026-12-10 20:50",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_ti_idle",
+   "id": "AcpNRW2d-g8IduDSSKzAVN1CYmndZ07OMcv0rt2FDNzuRFoUNMHTFVFOphBObHi0Lm9gKlJk",
+   "at": "2026-12-10 20:51",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_ti_atk",
+   "id": "AV7jDrBUBnQiW5rwspiwQmI6UQoDdfrDHGj1ZebCVjAeuRWzWuEiM4Q_IkmZSTZZf8ljsPtk",
+   "at": "2026-12-10 20:51",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_ti_sup",
+   "id": "Ac85YsQgyK8eVnzraYF6a6IEYEvrw44U1zNlRdjU1EKP48rLdhGQn6__bEMdJIpaNWM6VvYq",
+   "at": "2026-12-10 20:51",
+   "note": "take1"
+  },
+  {
+   "clip": "seeker_ti_hyp",
+   "id": "AfG3LNqs-F5Fk2eWlhAIun0yJX8IIrO8YJDDUdBnZLOOs8Wnm2BBFVp4926FCJSIRnoyInFq",
+   "at": "2026-12-10 20:51",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_ti_idle",
+   "id": "AUawYjotN8-_-Y3fgpum2XbSt_ZjwrQeLRpR6bIFHsbhk0wUozTwGUlnVGiexx-4LXthBbwX",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_ti_atk",
+   "id": "AfjSJi9yagULedBAhEh73TwINFT45Ef9kwGMBNZFneJdGxSwZTdioKFwVm70Y1NHKg4la7mq",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_ti_sup",
+   "id": "ARLlPdFlz3zGbS7KtXWIhhfVivOSATy3B7Xce-kQF1zCJBiZh9hIhROSlFE83LFeVKErH44F",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "cyborg_ti_hyp",
+   "id": "AV66pf99A1K40hU4oYKikTQFqarTcwHLRrKCDg18_oI27p8k9enY7G6ZdQp9lZ6dkNQTwiLm",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_ti_idle",
+   "id": "ARSU6e6uCQQZY8bL8j5NBq07-VUks7HD2xDl_r1kkMKNVokQK2FLs8roXaEjZos492IQdEnx",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_ti_atk",
+   "id": "AfuFHcqjCv__k2CIm8rZsx8Cek5_2l32WAKCIGpJZUc-HC7zb6PDlSgACQ9aLMCCnWFqWN8O",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_ti_sup",
+   "id": "AZNpzGHYUAm-0FrNdI1Y-gis5b-AJxYnfBuvcgWyRsE8pKUVNM29xhiIkggy8bxzIIILn7cm",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "redhood_ti_hyp",
+   "id": "AcfMhgXtIqKqe7PvDj_wRKo5qAe2O7sqB-yUHzZG2J0WdG4M4RHch3X4em46Qjq_V2Ye4Vrk",
+   "at": "2026-12-10 20:53",
+   "note": "take1"
+  },
+  {
+   "clip": "hippolyta_ti_idle",
+   "id": "ASS0AU_DCa9KDiw33PHgxXZ4LqZU1z1y4LTnHcNKNPCOpo7LPjdD4shxEjhUT8soByv1o_Fm",
+   "at": "2026-12-10 20:54",
+   "note": "take1"
+  },
+  {
+   "clip": "hippolyta_ti_atk",
+   "id": "AYPbiCUNbRSYU0DEoAPYilUhEO6-4KCyjunMRYhXWxs_QtkYgv9Lc5Q-rH0Ln4Kz4RrzItlk",
+   "at": "2026-12-10 20:54",
+   "note": "take1"
+  },
+  {
+   "clip": "hippolyta_ti_sup",
+   "id": "AfnwcX3hvdUswZZBnGCU_VukgHIqazJt98s5nzFkr4Osasb4-Sa-Q6YRRkDzPbVCoy4e50Ag",
+   "at": "2026-12-10 20:54",
+   "note": "take1"
+  },
+  {
+   "clip": "hippolyta_ti_hyp",
+   "id": "AfVkwSukleKR40YWfEtfOPVFx06EDQmI73z9lXAP8hVz7NXGNe8rBiTyHse02t19BO2FZvw9",
+   "at": "2026-12-10 20:54",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_ti_idle",
+   "id": "AXz7LmEds4-NUQTVVO4i3IEpEexjuDCcNUNH5Hii6Qbjc1niEphG5Odd47dqbI6Js7r5nCBF",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_ti_atk",
+   "id": "ARu9rzVVBfLtZ0QsEyJL1k2EymcYGlmNxmTRBOZylRRb_bp5GlsUPt9IZA8IWWA76Yy-6rod",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_ti_sup",
+   "id": "AbqsFiOgoG4WN5k1EUmggIk7_dUnJRLKTsR6Ty8_2diw-oIXYTv84c5SwYxwQ0Rsxk7YLqYw",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "liquidator_ti_hyp",
+   "id": "AW6B6TAbQrcKjqvIcyqn2PBoh3Ls6VuwxB7QGaCAPCvfKbLfZzdIuiVuhsBPwjdVDM373GW7",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_ti_idle",
+   "id": "AfH-WRxoHo-UfpmUg-7xf_fxXT2WmLpReMqyPYoL5VaKG3H2jyTo_RubDJmxFZKr4EY5Cjno",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_ti_atk",
+   "id": "AfFX_WDfHoTAbNE0O1Frvla2nFU3WC0Cqw_JuYQzjfxWlj2T88vbzoRXCjD2oqJtmTt58izy",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_ti_sup",
+   "id": "AXoWxRZbPedyJu3ChL4-dhikGh43zz-UWPEW6XB09jnw6kRNoZKIF4I_r-LJSxZ8uXhix_9w",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "mulan_ti_hyp",
+   "id": "AT0HuZ9pOZIYvV5fVET6kk2CBBC-zATe-LZbztgsm2ZVXSjfv71WkyPeh_qZVWBzq0qMxwmU",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_ti_idle",
+   "id": "AUWJLHbK3GHrFZTwoyT9RI0gcfd1Km7-LwPasADUZK87YqZh6FJaNtTUnxWlMAHOvFUTd0Rm",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_ti_atk",
+   "id": "AZO0QZ8wXoXuG9w29xlDXIH5tBENFPwVYoeTacPq8rzge7xsNBYse3s30TF0r4l0XQBhOUuK",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_ti_sup",
+   "id": "AcKYzjgipCdauJ50P06RfXhmNC3XSvDpy9XoKHAxe5wkbSSz4qmQlwYZWx-6TaiieyL0gsFV",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_ti_hyp",
+   "id": "AYIf0NCPwAx1gcR8HzLPeLC2yUdTfkP7eXy_DnvKlidjiAdWYJAYwZNElLbR_hspXCF-lYwY",
+   "at": "2026-12-10 20:56",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_ti_idle",
+   "id": "AeMVXY_cSuLg6-iqkjJeQbZ6PwQFrnhjg9L7yp_82yMzll9MhfCvYnnGAzgxaJo0IXxGjlg7",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_ti_atk",
+   "id": "AZiWdFH4CULrlhaIo9EUugVqfdjkWtuMlNcpX648hD7yPY4QVQrtXjVNjzZUfNBtsa0rRKgc",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_ti_sup",
+   "id": "AeFxDS1PYv2xZWifacW5BtLwe3VIXBm3JI2nx0Jx194f_PBx7UnKqJLe08qtikuMbP7TejqX",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "circe_ti_hyp",
+   "id": "Afz2zW4nWqt6DnoWkbFKD8RAtevdoi3rYiuw8IpDgMNFa8P2Sf4KqWCiPidw_9BCQnZBUiSb",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_ti_idle",
+   "id": "Ab3b7jJpu0VINGaLyTlvuNDYpKl9ldC-nqM9EqboE9Hjl3NzuCQc0rh4chgQ-RdrZRxS7kyI",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_ti_atk",
+   "id": "AbDCFQlcY1VtocWItqpEegRNnq7Bbr8Cn_OIPLtc3Pms1_uZNU1QEldFrhRMn0nZHgute4vJ",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_ti_sup",
+   "id": "AcgtlStFFiMe_0FoKSehsncLIOFq2mXfJ_5WL81xlIl63yJj__JzN47X30kv0DrBlsUfMKFu",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "catthief_ti_hyp",
+   "id": "AYhmCOr8bghd35QlvheiWeRlB8e-SXAGGqykboYXKVV5mO0v3jM0bWuidZJj8QqCTVpOLH68",
+   "at": "2026-12-10 20:58",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_ti_idle",
+   "id": "AQ8V4qzYt7imRIWkFXS9ADb9zFBzRTuLF9hlvZQ6ifxOzQvDTAp3C58jytPX0Xgzd29q9K2u",
+   "at": "2026-12-10 20:59",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_ti_atk",
+   "id": "AWwUe9ct4EoWx-p9fPKwdtstH4bU8nlbdxz6to94Ej30Jg_guQaYd3IOFLqCbu-ECGWimLir",
+   "at": "2026-12-10 20:59",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_ti_sup",
+   "id": "AaaWG1YjUnr5PZmzJAuxX5k77r5_H5t5Z1q699gyOaErgphiIX2ggy_y6XlK2GSyn5LnJ7NP",
+   "at": "2026-12-10 20:59",
+   "note": "take1"
+  },
+  {
+   "clip": "beast_ti_hyp",
+   "id": "AUTD5VT_JjF6D8w3DZJu-kyAJt_EUpKPEKe6pieF2J4VEVfOKrchI5fi4bBWfZS4es8sU01v",
+   "at": "2026-12-10 20:59",
+   "note": "take1"
+  },
+  {
+   "clip": "heartqueen_ti_atk",
+   "id": "AbNQvyGrSRp7jC9JHoATeQSMZhxe6eCcRIpBQzuxaVlgW7PUgoARWhx8F0nfJ87gkRwVWiQH",
+   "at": "2026-12-10 22:02",
+   "note": "retake 1: fire over the face and a tinted background -> light on the ruby heart"
+  },
+  {
+   "clip": "heartqueen_ti_atk",
+   "id": "AUavvub12xeMZmqzTsZ24ywczpRw_QTEcLLF0URnHm7jy7uXR1877rtGCXdw5hpWywurd-P1",
+   "at": "2026-12-10 22:10",
+   "note": "retake 2: retake 1 had a full-frame flare; one change from take 1: sceptre swings down to waist height"
+  }
+ ]
+}

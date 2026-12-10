@@ -601,7 +601,14 @@ def build_hero_entry(gid):
         s_bt, sm, ok = pack_adapted_or_ref(f"{gid}_bt_{sl}", f"{gid}_bt", 0.95)
         bt_sheets[sl] = s_bt; sim_bt[sl] = sm; vid += 1 if ok else 0
     ref = refs_m[f"{gid}_bt"]
-    SIM_GOD_DATA_MAP[gid] = {"newBt": {"slots": sim_bt}, "newTi": {"slots": sim_bt}}
+    # 295 (10.12.2026, Maxim «анимируй их через клинг»): Titan Idols anime clips of the hero; the right arena plays them once all four are cut
+    has_ti = all(f"{gid}_ti_{sl}" in adapt_m for sl in ("idle", "atk", "sup", "hyp"))
+    ti_sheets, sim_ti = (bt_sheets, sim_bt)
+    if has_ti:
+        ti_sheets, sim_ti = {}, {}
+        for sl in ("idle", "atk", "sup", "hyp"):
+            ti_sheets[sl], sim_ti[sl], _ = pack_adapted_or_ref(f"{gid}_ti_{sl}", f"{gid}_bt", 0.95)
+    SIM_GOD_DATA_MAP[gid] = {"newBt": {"slots": sim_bt}, "newTi": {"slots": sim_ti}}
     prev_arenas = {}
     if gid in PREV_GODS:
         pb, spb = {}, {}
@@ -611,7 +618,7 @@ def build_hero_entry(gid):
         prev_arenas = {"new_bt_prev": {"clipMap": {}, "sheets": pb}, "new_ti_prev": {"clipMap": {}, "sheets": pb}}
     kl = KLING["gods"].get(gid) or {}
     def sk(sl, short, title, desc):
-        return {"shortName": short, "title": title, "descRu": desc, "fxBadge": "Kling: БТ (TI не делается)",
+        return {"shortName": short, "title": title, "descRu": desc, "fxBadge": "Kling: БТ и TI" if has_ti else "Kling: БТ (TI не делается)",
                 "animRu": kl.get("notes", {}).get(sl, ""), "todoRu": kl.get("todo", {}).get(sl, ""), "balRu": kl.get("balance", ""),
                 "fxUpgraded": True, "fxVerdictRu": "Новый герой (задача 279): на стенде общий эффект FX2 по типу умения; эффекты игры делает игра."}
     return {
@@ -621,7 +628,7 @@ def build_hero_entry(gid):
         "arenas": {
             "live_bt": {"clipMap": {"atk": "idle", "sup": "idle", "hyp": "idle"}, "sheets": {"idle": {t: dict(ref[t], isConceptRef=True) for t in ("mob", "lite")}}},
             "new_bt": {"clipMap": {}, "sheets": bt_sheets},
-            "new_ti": {"clipMap": {}, "sheets": bt_sheets},
+            "new_ti": {"clipMap": {}, "sheets": ti_sheets},
             **prev_arenas,
         },
         "hasPrev": bool(prev_arenas),
