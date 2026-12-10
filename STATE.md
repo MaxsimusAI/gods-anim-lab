@@ -49,6 +49,11 @@ Clip and game effect are tracked separately. "12.11 take" = the sheet under `ass
   (damage on supers, melee leaps, links between action and damage, no stray lightning) are game effects for the coordinator.
 - Source videos: in the Kling history (ids in `pipeline/r279/kling_tasks_0612.json`); working copies only on the executor's machine.
 
+## Task 295 of the clone (10.12.2026): Titan Idols anime clips of the 12 genre heroes
+
+- All 48 TI clips published on the anime arena (stand v157), status "new" (wait for Maxim's look); imported into Titan Idols.
+  Jobs and prompts pipeline/r295/; 1 500 credits. Details and open findings: LOG.md 10.12.
+
 ## Higher goddesses (page higher.html), 27.11
 
 - PROTECTED (Maxim 27.11 01:29): Order, Plague, Fate, Life — v5 idle, entrance, skill and their game effects; Order's entrance

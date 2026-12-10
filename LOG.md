@@ -639,3 +639,19 @@ screen-left after each throw), retake 1 (square to the viewer, but only one gren
 forearm flick straight up «like tossing a ball up, without swinging his shoulder back» instead of an overhand lob.
 
 Credits: 5 jobs x 30 = 150 (the whole 150 allowed). Round 2 + 2b = 570; task 279 in all 2 880.
+
+## 2026-12-10 — task 295 of the clone: Titan Idols anime clips of the twelve genre heroes
+
+Maxim (10.12, in the game chat): «И ChatGPT сказал: выполнил твое задание по картинкам, вот вставляй, принимай героев, анимируй их через Kling.»
+- Input: the anime figures of ChatGPT task 125 of the clone (same designs as task 277/278, anime rendering), tight pictures built with
+  pipeline/tools/tight.py (C:/twkl/tight/<id>_ti_tight.png).
+- Prompts: the final prompt of each published BT clip of task 279 (pipeline/r295/prompts_ti.json) — the same move for the anime picture.
+- Kling: 50 jobs × 30 = 1 500 credits (48 takes + 2 retakes of the Queen of Hearts strike: take 1 fire over the face and a tinted
+  background, retake 1 a full-frame flare, retake 2 «swings the sceptre down beside her hip» used). No copyright refusal this time.
+  Credits left 11 659.
+- Cut with C:/twkl/kl/tools/cut295.py (cut279 with the anime figure as the tone target); 48 sheets ≤ 180×220, body 198 px, file
+  ≤ 100 % of the median live sheet. Release frames by eye: cleopatra atk/sup/hyp, hippolyta atk, beast atk (byeye.json).
+- Stand v157: build_full_manifest.py lets a hero's anime arena play its TI sheets; survey 36 actions, 0 console errors.
+- Executor's own findings (no remark of Maxim yet): single-frame muzzle flashes that light the body on Seeker atk/hyp, Cyborg atk,
+  Liquidator atk/sup (as in the published BT takes); Cyborg ult has a wide white laser cone on one frame; Red Riding Hood's ult
+  throw reads as a swing; no fresh-eyes reviewer agent was run.
